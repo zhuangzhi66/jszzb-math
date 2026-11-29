@@ -2,7 +2,7 @@
 
 面向江苏省普通高校"专转本"选拔考试（高等数学，150 分 / 120 分钟）的备考知识库：依据官方考试大纲，8 章 71 个题型，每个题型配套考情分析、核心公式、实战解题套路（含采分点）、低/中/高三道分级例题、高频失分点与折叠变式题，共 284 道题。所有例题与变式题的答案均经程序化验算与人工复核。
 
-在线访问：<https://zhuangzhi66.github.io/>
+在线访问：<https://zhuangzhi66.github.io/jszzb-math/>
 
 ## 内容结构
 
@@ -34,7 +34,7 @@ npm run docs:preview  # 预览构建产物（注意：build 之后需重启 prev
 
 推送到 `main` 分支即可自动部署（GitHub Actions，见 `.github/workflows/deploy.yml`）：构建 → 上传 → 发布到 GitHub Pages。仓库需在 Settings → Pages 中把 Source 设为 **GitHub Actions**（仅需设置一次）。
 
-本站部署为用户主站点仓库 `zhuangzhi66.github.io`，`base` 为 `/`；若迁移到普通项目仓库，需同步修改 `docs/.vitepress/config.mjs` 中的 `base`。
+本站部署为普通项目仓库 `jszzb-math`，站点地址为 `https://zhuangzhi66.github.io/jszzb-math/`（子路径），`base` 为 `/jszzb-math/`；若迁移到其他仓库名，需同步修改 `docs/.vitepress/config.mjs` 中的 `base`。
 
 ## 内容校验工具
 

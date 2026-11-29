@@ -7,9 +7,10 @@ import { fileURLToPath } from 'node:url'
 // ---------------------------------------------------------------------------
 // 站点基本配置
 // ---------------------------------------------------------------------------
-// 部署目标是用户主站点仓库 zhuangzhi66.github.io（访问 https://zhuangzhi66.github.io/，
-// 根路径），因此 base 为 '/'（VitePress 默认值，这里显式写出以便日后改仓库名时提醒修改）。
-// 若改为普通项目仓库（如 zsb），需要把 base 改成 '/仓库名/'。
+// 部署目标是普通项目仓库 jszzb-math（GitHub Pages 地址
+// https://zhuangzhi66.github.io/jszzb-math/，子路径），因此 base 为 '/jszzb-math/'。
+// 注意：base 必须与仓库名一致；若以后再换仓库名，此处要同步修改，
+// 否则线上会出现静态资源 404（页面空白无样式）。
 const docsDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 // ---------------------------------------------------------------------------
@@ -91,7 +92,7 @@ function cjkTokenize(text) {
 // ---------------------------------------------------------------------------
 export default defineConfig({
   lang: 'zh-CN',
-  base: '/',
+  base: '/jszzb-math/',
   title: '江苏专转本高数知识库',
   description:
     '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 71 个题型，例题与变式分级配套。',
