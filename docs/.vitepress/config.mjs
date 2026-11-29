@@ -97,6 +97,42 @@ export default defineConfig({
   description:
     '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 71 个题型，例题与变式分级配套。',
 
+  // 站点地图：让搜索引擎收录全部页面
+  sitemap: { hostname: 'https://zhuangzhi66.github.io/jszzb-math/' },
+
+  head: [
+    // 主题防闪烁：在 CSS 之前的最早时机读取本地偏好，避免暗色用户先看到白色闪屏
+    ['script', {}, `
+try {
+  const t = localStorage.getItem('vitepress-theme-appearance');
+  const dark = t ? JSON.parse(t) === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.classList.toggle('dark', dark);
+} catch (e) {}
+`],
+    // SEO 基础
+    ['meta', { name: 'keywords', content: '江苏专转本,专转本高数,专转本数学,高等数学,题型,解题方法,江苏专转本高数真题,极限,导数,积分,微分方程,二重积分,无穷级数,线性代数' }],
+    ['link', { rel: 'canonical', href: 'https://zhuangzhi66.github.io/jszzb-math/' }],
+    // Open Graph / 社交分享
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: '江苏专转本高数知识库' }],
+    ['meta', { property: 'og:locale', content: 'zh_CN' }],
+    ['meta', { property: 'og:title', content: '江苏专转本高数知识库' }],
+    ['meta', { property: 'og:description', content: '8 章 71 个题型，284 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
+    ['meta', { property: 'og:url', content: 'https://zhuangzhi66.github.io/jszzb-math/' }],
+    ['meta', { name: 'twitter:card', content: 'summary' }],
+    ['meta', { name: 'twitter:title', content: '江苏专转本高数知识库' }],
+    ['meta', { name: 'twitter:description', content: '8 章 71 个题型，284 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
+    // JSON-LD 结构化数据（帮助搜索引擎理解站点）
+    ['script', { type: 'application/ld+json' }, JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: '江苏专转本高数知识库',
+      url: 'https://zhuangzhi66.github.io/jszzb-math/',
+      inLanguage: 'zh-CN',
+      description: '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 71 个题型，例题与变式分级配套。',
+    })],
+  ],
+
   // KaTeX 数学公式：@mdit/plugin-katex 同时支持 $...$ 行内与 $$...$$ 行间语法。
   // 注意不要设置 vitepress 的 markdown.math:true——那条路径默认走 MathJax。
   // CSS/字体在 theme/index.js 里引入。
@@ -109,11 +145,12 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
+      { text: '公式自测', link: '/review/' },
       { text: '试卷结构', link: '/#试卷结构' },
       { text: '使用指南', link: '/#怎么用这套知识库' },
     ],
 
-    sidebar: [{ text: '首页', link: '/' }, ...sidebar],
+    sidebar: [{ text: '首页', link: '/' }, { text: '公式自测', link: '/review/' }, ...sidebar],
 
     // 顶部本地搜索：离线可用，不需要任何外部服务
     search: {

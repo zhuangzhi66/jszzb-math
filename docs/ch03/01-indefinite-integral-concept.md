@@ -38,6 +38,8 @@ $$\int\sin x\,\mathrm{d}x=-\cos x+C,\qquad \int\cos x\,\mathrm{d}x=\sin x+C,\qqu
 
 $$\int\sec x\tan x\,\mathrm{d}x=\sec x+C,\qquad \int\csc x\cot x\,\mathrm{d}x=-\csc x+C$$
 
+> 🔗 **联动记忆**：积分公式就是导数公式“倒着背”——每个等式右边求导就是被积函数。把 2.4 的导数表背熟，这张表自动免费；容易混的两对：$\tan x\to-\ln\lvert\cos x\rvert$ 与 $\cot x\to\ln\lvert\sin x\rvert$（符号跟着“谁在分母”走）。
+
 ## 三、实战解题套路
 
 **直接积分（三步）**

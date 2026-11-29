@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zhuangzhi66.github.io/jszzb-math/sitemap.xml
