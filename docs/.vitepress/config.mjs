@@ -131,6 +131,14 @@ try {
       inLanguage: 'zh-CN',
       description: '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 71 个题型，例题与变式分级配套。',
     })],
+    // 访问统计（GoatCounter，无 Cookie、隐私友好）：只在正式域名下加载，本地预览不统计
+    ['script', { 'data-goatcounter': 'https://zhuangzhi66.goatcounter.com/count', async: '' }, `
+if (location.host === 'zhuangzhi66.github.io') {
+  var s = document.createElement('script');
+  s.src = '//gc.zgo.at/count.js';
+  s.setAttribute('data-goatcounter', 'https://zhuangzhi66.goatcounter.com/count');
+  document.head.appendChild(s);
+}`],
   ],
 
   // KaTeX 数学公式：@mdit/plugin-katex 同时支持 $...$ 行内与 $$...$$ 行间语法。
