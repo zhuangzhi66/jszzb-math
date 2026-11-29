@@ -1,0 +1,17 @@
+/* 长公式在窄屏上可横向滚动，不撑破版面（移动端关键） */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 0;
+}
+
+/* 正文区稍加宽：公式、表格更舒展 */
+.VPDoc .container .content {
+  max-width: 820px;
+}
+
+/* 章节目录页的表格换行更自然 */
+.vp-doc table {
+  display: table;
+  width: 100%;
+}

@@ -1,0 +1,14 @@
+# 构建产物与依赖
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# 本机专属文件：国内镜像配置与锁文件（保留在本机，不入库，
+# CI 端直接使用 npm 官方源；换机器克隆后 npm install 即可）
+.npmrc
+package-lock.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log

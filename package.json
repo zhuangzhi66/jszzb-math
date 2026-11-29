@@ -1,0 +1,16 @@
+{
+  "name": "zsb-math-kb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@mdit/plugin-katex": "^1.2.1",
+    "katex": "^0.19.1",
+    "vitepress": "^1.6.4"
+  }
+}
