@@ -1,4 +1,4 @@
-# 4.10 极坐标下计算二重积分
+# 4.11 极坐标下计算二重积分
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：8 分
 
@@ -119,4 +119,4 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 
 ---
 
-**关联题型**：[4.9 直角坐标下计算二重积分](./09-double-integral-cartesian.md)　｜　[4.8 二重积分的概念、性质与交换积分次序](./08-double-integral-concept.md)　｜　凑微分与分部积分见 3.2、3.4
+**关联题型**：[4.10 直角坐标下计算二重积分](./10-double-integral-cartesian.md)　｜　[4.9 二重积分的概念、性质与交换积分次序](./09-double-integral-concept.md)　｜　凑微分与分部积分见 3.2、3.4

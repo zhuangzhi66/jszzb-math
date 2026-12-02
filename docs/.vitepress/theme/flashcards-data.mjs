@@ -42,10 +42,11 @@ export const flashcards = [
   // ---------- 第 4 章 多元函数微积分学 ----------
   { ch: 4, front: '$z=x^{y}$（$x>0$）的两个一阶偏导？', back: '$\\dfrac{\\partial z}{\\partial x}=yx^{y-1}$（对 $x$ 是幂函数）；$\\dfrac{\\partial z}{\\partial y}=x^{y}\\ln x$（对 $y$ 是指数函数）', tag: '偏导数', link: '/ch04/02-partial-derivatives.html' },
   { ch: 4, front: '全微分公式？', back: '$\\mathrm{d}z=\\dfrac{\\partial z}{\\partial x}\\mathrm{d}x+\\dfrac{\\partial z}{\\partial y}\\mathrm{d}y$（两个偏导都要带 $\\mathrm{d}x$、$\\mathrm{d}y$）', tag: '全微分', link: '/ch04/03-total-differential.html' },
-  { ch: 4, front: '二元极值的 $AC-B^{2}$ 判别法？', back: '$AC-B^{2}>0$ 且 $A>0$ 极小、$A<0$ 极大；$AC-B^{2}<0$ 不是极值；$=0$ 失效需另判', tag: '极值', link: '/ch04/06-unconditional-extremum.html' },
-  { ch: 4, front: '隐函数 $F(x,y,z)=0$ 的偏导公式？', back: '$\\dfrac{\\partial z}{\\partial x}=-\\dfrac{F_x}{F_z}$，$\\dfrac{\\partial z}{\\partial y}=-\\dfrac{F_y}{F_z}$（注意负号，分母是 $F_z$）', tag: '隐函数', link: '/ch04/05-implicit-function.html' },
-  { ch: 4, front: '极坐标下二重积分的面积微元？', back: '$\\mathrm{d}\\sigma=r\\,\\mathrm{d}r\\,\\mathrm{d}\\theta$（被积函数整体要再乘一个 $r$）', tag: '二重积分', link: '/ch04/10-double-integral-polar.html' },
-  { ch: 4, front: '$z=f(xy,\\ x+y)$（$f$ 有二阶连续偏导）的 $\\dfrac{\\partial z}{\\partial x}=?$', back: '$y f_{1}+f_{2}$（每条路径一项，乘上中间变量的导数）', tag: '链式法则', link: '/ch04/04-chain-rule.html' },
+  { ch: 4, front: '二元函数“偏导数连续、可微、连续”的关系链？', back: '偏导数连续 $\\Rightarrow$ 可微 $\\Rightarrow$ 连续（且可微 $\\Rightarrow$ 偏导数存在）；反过来都不成立，偏导数存在与连续互不推出', tag: '可微', link: '/ch04/04-differentiable-continuous.html' },
+  { ch: 4, front: '二元极值的 $AC-B^{2}$ 判别法？', back: '$AC-B^{2}>0$ 且 $A>0$ 极小、$A<0$ 极大；$AC-B^{2}<0$ 不是极值；$=0$ 失效需另判', tag: '极值', link: '/ch04/07-unconditional-extremum.html' },
+  { ch: 4, front: '隐函数 $F(x,y,z)=0$ 的偏导公式？', back: '$\\dfrac{\\partial z}{\\partial x}=-\\dfrac{F_x}{F_z}$，$\\dfrac{\\partial z}{\\partial y}=-\\dfrac{F_y}{F_z}$（注意负号，分母是 $F_z$）', tag: '隐函数', link: '/ch04/06-implicit-function.html' },
+  { ch: 4, front: '极坐标下二重积分的面积微元？', back: '$\\mathrm{d}\\sigma=r\\,\\mathrm{d}r\\,\\mathrm{d}\\theta$（被积函数整体要再乘一个 $r$）', tag: '二重积分', link: '/ch04/11-double-integral-polar.html' },
+  { ch: 4, front: '$z=f(xy,\\ x+y)$（$f$ 有二阶连续偏导）的 $\\dfrac{\\partial z}{\\partial x}=?$', back: '$y f_{1}+f_{2}$（每条路径一项，乘上中间变量的导数）', tag: '链式法则', link: '/ch04/05-chain-rule.html' },
 
   // ---------- 第 5 章 无穷级数 ----------
   { ch: 5, front: '$p$-级数 $\\sum\\limits_{n=1}^{\\infty}\\dfrac{1}{n^{p}}$ 何时收敛？', back: '$p>1$ 收敛；$p\\le 1$ 发散（调和级数 $p=1$ 发散）', tag: '常用级数', link: '/ch05/01-series-concept.html' },

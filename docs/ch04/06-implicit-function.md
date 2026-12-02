@@ -1,4 +1,4 @@
-# 4.5 由一个方程确定的隐函数的求导
+# 4.6 由一个方程确定的隐函数的求导
 
 > ⭐⭐⭐ ｜ 常见落点：填空题、计算题 ｜ 常见分值：填空 4 分，计算 8 分
 
@@ -113,4 +113,4 @@ $$\frac{\partial z}{\partial x}=-\frac{2x}{2z-4}=\frac{x}{2-z},\qquad \frac{\par
 
 ---
 
-**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.3 全微分的计算](./03-total-differential.md)　｜　[4.4 多元复合函数的求导法则（链式法则）](./04-chain-rule.md)　｜　一元隐函数求导见 2.5
+**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.3 全微分的计算](./03-total-differential.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　一元隐函数求导见 2.5

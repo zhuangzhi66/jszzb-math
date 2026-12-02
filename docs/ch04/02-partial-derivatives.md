@@ -4,7 +4,7 @@
 
 ## 一、考情与题型特征
 
-- **常考形式**：填空题“设 $z=f(x,y)$，则 $\dfrac{\partial z}{\partial x}=$　　”“$\dfrac{\partial^{2}z}{\partial x\partial y}=$　　”；计算题“求函数的一阶、二阶偏导数”。它也是 4.3～4.7 每一道题的基础动作。
+- **常考形式**：填空题“设 $z=f(x,y)$，则 $\dfrac{\partial z}{\partial x}=$　　”“$\dfrac{\partial^{2}z}{\partial x\partial y}=$　　”；计算题“求函数的一阶、二阶偏导数”。它也是 4.3～4.8 每一道题的基础动作。
 - **识别信号**：出现记号 $\dfrac{\partial z}{\partial x}$、$f_x$、$f_{xy}$，“偏导数”“二阶偏导数”；函数以显式 $z=f(x,y)$ 或 $u=f(x,y,z)$ 给出。
 - **本质**：对哪个变量求导，就把其余变量统统看成常数，然后按一元函数的求导法则求导（见 2.4）。
 
@@ -131,4 +131,4 @@ $$\frac{\partial z}{\partial y}=\frac{1}{1+\left(\dfrac{y}{x}\right)^{2}}\cdot\f
 
 ---
 
-**关联题型**：[4.3 全微分的计算](./03-total-differential.md)　｜　[4.4 多元复合函数的求导法则（链式法则）](./04-chain-rule.md)　｜　一元函数的求导法则见 2.4
+**关联题型**：[4.3 全微分的计算](./03-total-differential.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　一元函数的求导法则见 2.4

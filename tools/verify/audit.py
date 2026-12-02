@@ -2,7 +2,7 @@
 """Full audit of the knowledge base (all chapters).
 
 Run from the project root:  python tools/verify/audit.py
-  1. every expected page (71 type pages + 8 chapter indexes) exists and is non-trivial;
+  1. every expected page (72 type pages + 8 chapter indexes) exists and is non-trivial;
   2. every chapter's SymPy verification script passes (exit code 0);
   3. page-level answer snippets are present (page_answers.py);
   4. relative markdown links resolve to existing files;
@@ -31,9 +31,10 @@ PAGES = {
              "04-integration-by-parts", "05-rational-irrational", "06-definite-integral-properties",
              "07-variable-upper-limit", "08-definite-integral-methods", "09-improper-integral", "10-area",
              "11-volume-of-revolution", "12-definite-integral-comprehensive"],
-    "ch04": ["01-multivariate-concept", "02-partial-derivatives", "03-total-differential", "04-chain-rule",
-             "05-implicit-function", "06-unconditional-extremum", "07-conditional-extremum",
-             "08-double-integral-concept", "09-double-integral-cartesian", "10-double-integral-polar"],
+    "ch04": ["01-multivariate-concept", "02-partial-derivatives", "03-total-differential",
+             "04-differentiable-continuous", "05-chain-rule", "06-implicit-function",
+             "07-unconditional-extremum", "08-conditional-extremum",
+             "09-double-integral-concept", "10-double-integral-cartesian", "11-double-integral-polar"],
     "ch05": ["01-series-concept", "02-positive-series-tests", "03-alternating-series",
              "04-absolute-conditional", "05-power-series"],
     "ch06": ["01-ode-concept", "02-separable", "03-homogeneous", "04-first-order-linear", "05-ode-applications",
@@ -72,7 +73,7 @@ for ch, names in PAGES.items():
     idx = os.path.join("docs", ch, "index.md")
     if not os.path.isfile(idx):
         problems.append(f"MISSING chapter index {idx}")
-summary.append(f"expected type pages: {total_pages} (71) + 8 chapter indexes")
+summary.append(f"expected type pages: {total_pages} (72) + 8 chapter indexes")
 
 # 2. SymPy verification scripts
 for ch in PAGES:

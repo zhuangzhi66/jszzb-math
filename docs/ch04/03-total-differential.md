@@ -28,6 +28,8 @@ $$\Delta z=A\Delta x+B\Delta y+o(\rho),\qquad \rho=\sqrt{(\Delta x)^{2}+(\Delta 
 - 充分条件：偏导数存在且连续 $\Rightarrow$ 可微。
 - 偏导数存在不能保证可微；连续也不能保证可微。
 
+这几条关系的完整含义、反例与判定方法见 4.4。
+
 **3. 全微分的计算公式**
 
 $$\mathrm{d}z=\frac{\partial z}{\partial x}\mathrm{d}x+\frac{\partial z}{\partial y}\mathrm{d}y$$
@@ -135,4 +137,4 @@ $$\frac{\partial z}{\partial x}=\frac{1}{1+u^{2}}\cdot\frac{\partial u}{\partial
 
 ---
 
-**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.4 多元复合函数的求导法则（链式法则）](./04-chain-rule.md)　｜　[4.5 由一个方程确定的隐函数的求导](./05-implicit-function.md)　｜　一元函数的微分见 2.6
+**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　[4.6 由一个方程确定的隐函数的求导](./06-implicit-function.md)　｜　一元函数的微分见 2.6

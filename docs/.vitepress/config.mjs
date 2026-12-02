@@ -95,7 +95,7 @@ export default defineConfig({
   base: '/jszzb-math/',
   title: '江苏专转本高数知识库',
   description:
-    '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 71 个题型，例题与变式分级配套。',
+    '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 72 个题型，例题与变式分级配套。',
 
   // 站点地图：让搜索引擎收录全部页面
   sitemap: { hostname: 'https://zhuangzhi66.github.io/jszzb-math/' },
@@ -117,11 +117,11 @@ try {
     ['meta', { property: 'og:site_name', content: '江苏专转本高数知识库' }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
     ['meta', { property: 'og:title', content: '江苏专转本高数知识库' }],
-    ['meta', { property: 'og:description', content: '8 章 71 个题型，284 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
+    ['meta', { property: 'og:description', content: '8 章 72 个题型，288 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
     ['meta', { property: 'og:url', content: 'https://zhuangzhi66.github.io/jszzb-math/' }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
     ['meta', { name: 'twitter:title', content: '江苏专转本高数知识库' }],
-    ['meta', { name: 'twitter:description', content: '8 章 71 个题型，284 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
+    ['meta', { name: 'twitter:description', content: '8 章 72 个题型，288 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
     // JSON-LD 结构化数据（帮助搜索引擎理解站点）
     ['script', { type: 'application/ld+json' }, JSON.stringify({
       '@context': 'https://schema.org',
@@ -129,7 +129,7 @@ try {
       name: '江苏专转本高数知识库',
       url: 'https://zhuangzhi66.github.io/jszzb-math/',
       inLanguage: 'zh-CN',
-      description: '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 71 个题型，例题与变式分级配套。',
+      description: '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 72 个题型，例题与变式分级配套。',
     })],
     // 访问统计（GoatCounter，无 Cookie、隐私友好）：只在正式域名下加载，本地预览不统计
     ['script', { 'data-goatcounter': 'https://zhuangzhi66.goatcounter.com/count', async: '' }, `

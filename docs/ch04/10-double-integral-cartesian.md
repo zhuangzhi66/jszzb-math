@@ -1,4 +1,4 @@
-# 4.9 直角坐标下计算二重积分
+# 4.10 直角坐标下计算二重积分
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：8 分
 
@@ -31,7 +31,7 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
 **3. 什么时候换次序**
 
-给出的次序内层积不出来（如 $\int e^{-y^{2}}\,\mathrm{d}y$、$\int\dfrac{\sin y}{y}\,\mathrm{d}y$），或者分块太多时，按 4.8 的步骤交换积分次序。
+给出的次序内层积不出来（如 $\int e^{-y^{2}}\,\mathrm{d}y$、$\int\dfrac{\sin y}{y}\,\mathrm{d}y$），或者分块太多时，按 4.9 的步骤交换积分次序。
 
 ## 三、实战解题套路
 
@@ -111,4 +111,4 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
 ---
 
-**关联题型**：[4.8 二重积分的概念、性质与交换积分次序](./08-double-integral-concept.md)　｜　[4.10 极坐标下计算二重积分](./10-double-integral-polar.md)　｜　定积分的对称性简化见 3.6
+**关联题型**：[4.9 二重积分的概念、性质与交换积分次序](./09-double-integral-concept.md)　｜　[4.11 极坐标下计算二重积分](./11-double-integral-polar.md)　｜　定积分的对称性简化见 3.6
