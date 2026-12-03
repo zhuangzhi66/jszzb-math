@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 4.5「多元复合函数的求导法则（链式法则）」：常见落点 计算题，常见分值 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.5 多元复合函数的求导法则（链式法则）
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：8 分
@@ -125,4 +129,4 @@ $$\frac{\partial f_{1}}{\partial y}=x f_{11}+f_{12},\qquad \frac{\partial f_{2}}
 
 ---
 
-**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.3 全微分的计算](./03-total-differential.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.6 由一个方程确定的隐函数的求导](./06-implicit-function.md)　｜　一元复合函数的链式法则见 2.4
+**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.3 全微分的计算](./03-total-differential.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.6 由一个方程确定的隐函数的求导](./06-implicit-function.md)　｜　一元复合函数的链式法则见 [2.4](../ch02/04-derivative-rules-higher-order.md)

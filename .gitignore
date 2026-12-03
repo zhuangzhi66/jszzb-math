@@ -3,10 +3,11 @@ node_modules/
 docs/.vitepress/dist/
 docs/.vitepress/cache/
 
-# 本机专属文件：国内镜像配置与锁文件（保留在本机，不入库，
-# CI 端直接使用 npm 官方源；换机器克隆后 npm install 即可）
+# 本机专属文件：国内镜像配置（.npmrc 指向 npmmirror，保留在本机不入库；
+# package-lock.json 已提交入库，且 resolved 地址统一指向官方 npm 源，
+# CI 用 npm ci 精确安装；本地如用镜像安装，npm 会按镜像改写 lockfile，
+# 提交前请再执行一次：npm install --package-lock-only --registry=https://registry.npmjs.org）
 .npmrc
-package-lock.json
 
 # 系统与编辑器
 .DS_Store

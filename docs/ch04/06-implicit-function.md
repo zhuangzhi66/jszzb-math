@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 4.6「由一个方程确定的隐函数的求导」：常见落点 填空题、计算题，常见分值 填空 4 分，计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.6 由一个方程确定的隐函数的求导
 
 > ⭐⭐⭐ ｜ 常见落点：填空题、计算题 ｜ 常见分值：填空 4 分，计算 8 分
@@ -5,7 +9,7 @@
 ## 一、考情与题型特征
 
 - **常考形式**：填空题“设 $z=z(x,y)$ 由方程……确定，则 $\dfrac{\partial z}{\partial x}=$　　”“$y'\big|_{x=0}=$　　”；计算题“求 $\dfrac{\partial z}{\partial x}$、$\dfrac{\partial z}{\partial y}$ 及 $\dfrac{\partial^{2}z}{\partial x^{2}}$”。所给方程往往解不出 $z$（如 $e^{z}=xyz$），或者解出来很麻烦。
-- **识别信号**：“由方程 $F(x,y,z)=0$ 所确定”“确定 $z=z(x,y)$”“确定 $y=y(x)$”；一元隐函数求导（见 2.5）是它的特例。
+- **识别信号**：“由方程 $F(x,y,z)=0$ 所确定”“确定 $z=z(x,y)$”“确定 $y=y(x)$”；一元隐函数求导（见 [2.5](../ch02/05-implicit-parametric.md)）是它的特例。
 - **本质**：$z$ 是 $x$、$y$ 的函数，方程两边求偏导时含 $z$ 的项要乘上 $z_x$（或 $z_y$），然后解出来；公式法把这个结果固定成 $-\dfrac{F_x}{F_z}$。
 
 ## 二、核心公式与前置定理
@@ -16,7 +20,7 @@
 
 $$\frac{\partial z}{\partial x}=-\frac{F_{x}}{F_{z}},\qquad \frac{\partial z}{\partial y}=-\frac{F_{y}}{F_{z}}$$
 
-一元隐函数 $F(x,y)=0$ 确定 $y=y(x)$ 时（见 2.5）：
+一元隐函数 $F(x,y)=0$ 确定 $y=y(x)$ 时（见 [2.5](../ch02/05-implicit-parametric.md)）：
 
 $$\frac{\mathrm{d}y}{\mathrm{d}x}=-\frac{F_{x}}{F_{y}}$$
 
@@ -113,4 +117,4 @@ $$\frac{\partial z}{\partial x}=-\frac{2x}{2z-4}=\frac{x}{2-z},\qquad \frac{\par
 
 ---
 
-**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.3 全微分的计算](./03-total-differential.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　一元隐函数求导见 2.5
+**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.3 全微分的计算](./03-total-differential.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　一元隐函数求导见 [2.5](../ch02/05-implicit-parametric.md)

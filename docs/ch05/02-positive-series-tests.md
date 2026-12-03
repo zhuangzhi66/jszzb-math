@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 5.2「正项级数的审敛法：比较审敛法与比值审敛法」：常见落点 选择题、填空题，常见分值 4 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 5.2 正项级数的审敛法：比较审敛法与比值审敛法
 
 > ⭐⭐⭐ ｜ 常见落点：选择题、填空题 ｜ 常见分值：4 分
@@ -31,7 +35,7 @@ $$\lim\limits_{n\to\infty}\dfrac{u_n}{v_n}=l$$
 
 实战中取 $v_n=\dfrac{1}{n^{p}}$：算 $\lim\limits_{n\to\infty}\dfrac{u_n}{\dfrac{1}{n^{p}}}$，结果是非零有限数，$\sum\limits_{n=1}^{\infty}u_n$ 就与 p-级数 $\sum\limits_{n=1}^{\infty}\dfrac{1}{n^{p}}$ 同敛散。
 
-**3. 常用的比较标尺**（$n\to\infty$ 时的等价关系，见 1.5）
+**3. 常用的比较标尺**（$n\to\infty$ 时的等价关系，见 [1.5](../ch01/05-equivalent-infinitesimal.md)）
 
 | 通项 $u_n$ | 与之同阶的 $\dfrac{c}{n^{p}}$ | $\sum\limits_{n=1}^{\infty}u_n$ 的敛散性 |
 |---|---|---|
@@ -139,4 +143,4 @@ A. $\sum\limits_{n=1}^{\infty}\sin\dfrac{1}{n}$　　B. $\sum\limits_{n=1}^{\inf
 
 ---
 
-**关联题型**：[5.1 数项级数的概念、性质与常用级数](./01-series-concept.md)　｜　[5.4 绝对收敛与条件收敛](./04-absolute-conditional.md)　｜　等价无穷小见 1.5
+**关联题型**：[5.1 数项级数的概念、性质与常用级数](./01-series-concept.md)　｜　[5.4 绝对收敛与条件收敛](./04-absolute-conditional.md)　｜　等价无穷小见 [1.5](../ch01/05-equivalent-infinitesimal.md)

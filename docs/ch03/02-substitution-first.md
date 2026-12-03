@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 3.2「第一类换元法（凑微分）」：常见落点 计算题，常见分值 计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 3.2 第一类换元法（凑微分）
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：计算 8 分
@@ -24,7 +28,7 @@ $$\int f[\varphi(x)]\varphi'(x)\,\mathrm{d}x=\int f[\varphi(x)]\,\mathrm{d}\left
 | $x\,\mathrm{d}x$ | $x\,\mathrm{d}x=\dfrac{1}{2}\mathrm{d}(x^{2})$ |
 | $\dfrac{\mathrm{d}x}{x^{2}}$ | $\dfrac{\mathrm{d}x}{x^{2}}=-\mathrm{d}\left(\dfrac{1}{x}\right)$ |
 | $\dfrac{\mathrm{d}x}{\sqrt{x}}$ | $\dfrac{\mathrm{d}x}{\sqrt{x}}=2\,\mathrm{d}(\sqrt{x})$ |
-| $\dfrac{\mathrm{d}x}{x}$ | $\dfrac{\mathrm{d}x}{x}=\mathrm{d}(\ln x)$ |
+| $\dfrac{\mathrm{d}x}{x}$ | $\dfrac{\mathrm{d}x}{x}=\mathrm{d}(\ln\lvert x\rvert)$ |
 | $e^{x}\,\mathrm{d}x$ | $e^{x}\,\mathrm{d}x=\mathrm{d}(e^{x})$ |
 | $\cos x\,\mathrm{d}x$、$\sin x\,\mathrm{d}x$ | $\cos x\,\mathrm{d}x=\mathrm{d}(\sin x)$，$\sin x\,\mathrm{d}x=-\mathrm{d}(\cos x)$ |
 | $\sec^{2}x\,\mathrm{d}x$ | $\sec^{2}x\,\mathrm{d}x=\mathrm{d}(\tan x)$ |
@@ -100,4 +104,4 @@ $$\int x\sqrt{1+x^{2}}\,\mathrm{d}x=\frac{1}{2}\int\sqrt{1+x^{2}}\,\mathrm{d}(1+
 
 ---
 
-**关联题型**：[3.3 第二类换元法](./03-substitution-second.md)　｜　[3.4 分部积分法](./04-integration-by-parts.md)　｜　[3.8 定积分的换元与分部](./08-definite-integral-methods.md)
+**关联题型**：[3.3 第二类换元法：三角代换与根式代换](./03-substitution-second.md)　｜　[3.4 分部积分法](./04-integration-by-parts.md)　｜　[3.8 牛顿-莱布尼茨公式与定积分的换元、分部积分法](./08-definite-integral-methods.md)

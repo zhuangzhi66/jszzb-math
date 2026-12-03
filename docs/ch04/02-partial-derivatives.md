@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 4.2「偏导数的计算」：常见落点 填空题、计算题，常见分值 填空 4 分，计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.2 偏导数的计算
 
 > ⭐⭐⭐ ｜ 常见落点：填空题、计算题 ｜ 常见分值：填空 4 分，计算 8 分
@@ -6,7 +10,7 @@
 
 - **常考形式**：填空题“设 $z=f(x,y)$，则 $\dfrac{\partial z}{\partial x}=$　　”“$\dfrac{\partial^{2}z}{\partial x\partial y}=$　　”；计算题“求函数的一阶、二阶偏导数”。它也是 4.3～4.8 每一道题的基础动作。
 - **识别信号**：出现记号 $\dfrac{\partial z}{\partial x}$、$f_x$、$f_{xy}$，“偏导数”“二阶偏导数”；函数以显式 $z=f(x,y)$ 或 $u=f(x,y,z)$ 给出。
-- **本质**：对哪个变量求导，就把其余变量统统看成常数，然后按一元函数的求导法则求导（见 2.4）。
+- **本质**：对哪个变量求导，就把其余变量统统看成常数，然后按一元函数的求导法则求导（见 [2.4](../ch02/04-derivative-rules-higher-order.md)）。
 
 ## 二、核心公式与前置定理
 
@@ -18,7 +22,7 @@ $$\frac{\partial z}{\partial x}\Big|_{(x_0,y_0)}=\lim\limits_{\Delta x\to0}\frac
 
 **2. 求偏导数的操作**
 
-对 $x$ 求偏导时把 $y$ 看成常数，对 $y$ 求偏导时把 $x$ 看成常数，一元函数的求导公式和法则（见 2.4）全部照用，例如
+对 $x$ 求偏导时把 $y$ 看成常数，对 $y$ 求偏导时把 $x$ 看成常数，一元函数的求导公式和法则（见 [2.4](../ch02/04-derivative-rules-higher-order.md)）全部照用，例如
 
 $$\frac{\partial}{\partial x}\left(x^{a}y^{b}\right)=a x^{a-1}y^{b},\qquad \frac{\partial}{\partial x}\left(e^{xy}\right)=y e^{xy},\qquad \frac{\partial}{\partial x}\left(\sin(xy)\right)=y\cos(xy)$$
 
@@ -72,7 +76,7 @@ $$\frac{\partial z}{\partial y}=2x^{3}y-x+3y^{2}$$
 
 **例 2**（难度：中 · 填空题）　设 $z=\arctan\dfrac{y}{x}$，则 $\dfrac{\partial z}{\partial x}=$　　　，$\dfrac{\partial z}{\partial y}=$　　　.
 
-**解析**　外层 $\arctan u$ 的导数是 $\dfrac{1}{1+u^{2}}$，再乘上内层 $u=\dfrac{y}{x}$ 对相应变量的导数（见 2.4）。
+**解析**　外层 $\arctan u$ 的导数是 $\dfrac{1}{1+u^{2}}$，再乘上内层 $u=\dfrac{y}{x}$ 对相应变量的导数（见 [2.4](../ch02/04-derivative-rules-higher-order.md)）。
 
 对 $x$ 求偏导：$\dfrac{\partial}{\partial x}\left(\dfrac{y}{x}\right)=-\dfrac{y}{x^{2}}$，
 
@@ -131,4 +135,4 @@ $$\frac{\partial z}{\partial y}=\frac{1}{1+\left(\dfrac{y}{x}\right)^{2}}\cdot\f
 
 ---
 
-**关联题型**：[4.3 全微分的计算](./03-total-differential.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　一元函数的求导法则见 2.4
+**关联题型**：[4.3 全微分的计算](./03-total-differential.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　一元函数的求导法则见 [2.4](../ch02/04-derivative-rules-higher-order.md)

@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 4.3「全微分的计算」：常见落点 填空题、计算题，常见分值 填空 4 分，计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.3 全微分的计算
 
 > ⭐⭐⭐ ｜ 常见落点：填空题、计算题 ｜ 常见分值：填空 4 分，计算 8 分
@@ -28,7 +32,7 @@ $$\Delta z=A\Delta x+B\Delta y+o(\rho),\qquad \rho=\sqrt{(\Delta x)^{2}+(\Delta 
 - 充分条件：偏导数存在且连续 $\Rightarrow$ 可微。
 - 偏导数存在不能保证可微；连续也不能保证可微。
 
-这几条关系的完整含义、反例与判定方法见 4.4。
+这几条关系的完整含义、反例与判定方法见 [4.4](./04-differentiable-continuous.md)。
 
 **3. 全微分的计算公式**
 
@@ -38,7 +42,7 @@ $$\mathrm{d}z=\frac{\partial z}{\partial x}\mathrm{d}x+\frac{\partial z}{\partia
 
 $$\mathrm{d}u=\frac{\partial u}{\partial x}\mathrm{d}x+\frac{\partial u}{\partial y}\mathrm{d}y+\frac{\partial u}{\partial z}\mathrm{d}z$$
 
-**4. 微分法则**（与一元函数相同，见 2.6）
+**4. 微分法则**（与一元函数相同，见 [2.6](../ch02/06-differential.md)）
 
 $$\mathrm{d}(u\pm v)=\mathrm{d}u\pm\mathrm{d}v,\qquad \mathrm{d}(uv)=v\,\mathrm{d}u+u\,\mathrm{d}v,\qquad \mathrm{d}\left(\frac{u}{v}\right)=\frac{v\,\mathrm{d}u-u\,\mathrm{d}v}{v^{2}}\quad(v\ne0)$$
 
@@ -137,4 +141,4 @@ $$\frac{\partial z}{\partial x}=\frac{1}{1+u^{2}}\cdot\frac{\partial u}{\partial
 
 ---
 
-**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　[4.6 由一个方程确定的隐函数的求导](./06-implicit-function.md)　｜　一元函数的微分见 2.6
+**关联题型**：[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　[4.4 可微、偏导数存在、连续的关系](./04-differentiable-continuous.md)　｜　[4.5 多元复合函数的求导法则（链式法则）](./05-chain-rule.md)　｜　[4.6 由一个方程确定的隐函数的求导](./06-implicit-function.md)　｜　一元函数的微分见 [2.6](../ch02/06-differential.md)

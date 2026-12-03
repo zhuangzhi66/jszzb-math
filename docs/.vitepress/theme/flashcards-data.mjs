@@ -1,6 +1,7 @@
-// 公式自测卡片数据：被 /review 页面与章节导学页共用。
+// 公式自测卡片数据：被 /review 页面（Flashcards.vue）使用。
 // front = 提问（考生先想），back = 结论（与对应题型页“核心公式”模块一致），
 // tag = 考点标签（用于按标签筛选），link = 对应题型页（点“看详解”跳转）。
+// link 是不带站点子路径（base）的站内路径，Flashcards.vue 渲染时统一用 withBase() 补上。
 // 内容来源：docs/chNN/ 各页“二、核心公式与前置定理”模块，均经 SymPy 验算。
 export const flashcards = [
   // ---------- 第 1 章 函数、极限与连续 ----------
@@ -17,7 +18,7 @@ export const flashcards = [
   { ch: 2, front: '$(\\sin x)\'$、$(\\cos x)\'$、$(\\tan x)\'$ 分别是什么？', back: '$(\\sin x)\'=\\cos x$；$(\\cos x)\'=-\\sin x$；$(\\tan x)\'=\\sec^{2}x$', tag: '求导公式', link: '/ch02/04-derivative-rules-higher-order.html' },
   { ch: 2, front: '$(\\arcsin x)\'$ 与 $(\\arctan x)\'$ 分别是什么？', back: '$(\\arcsin x)\'=\\dfrac{1}{\\sqrt{1-x^{2}}}$；$(\\arctan x)\'=\\dfrac{1}{1+x^{2}}$', tag: '求导公式', link: '/ch02/04-derivative-rules-higher-order.html' },
   { ch: 2, front: '$(a^{x})\'$ 与 $(\\log_a x)\'$ 分别是什么？', back: '$(a^{x})\'=a^{x}\\ln a$；$(\\log_a x)\'=\\dfrac{1}{x\\ln a}$', tag: '求导公式', link: '/ch02/04-derivative-rules-higher-order.html' },
-  { ch: 2, front: '参数方程 $\\begin{cases}x=\\varphi(t)\\\\ y=\\psi(t)\\end{cases}$ 的 $\\dfrac{dy}{dx}=?$', back: '$\\dfrac{dy}{dx}=\\dfrac{\\psi\'(t)}{\\varphi\'(t)}$；二阶：$\\dfrac{d^{2}y}{dx^{2}}=\\dfrac{\\frac{d}{dt}\\left(\\frac{dy}{dx}\\right)}{\\frac{dx}{dt}}$（不是 $\\frac{\\psi\'\'(t)}{\\varphi\'\'(t)}$）', tag: '参数方程', link: '/ch02/05-implicit-parametric.md' },
+  { ch: 2, front: '参数方程 $\\begin{cases}x=\\varphi(t)\\\\ y=\\psi(t)\\end{cases}$ 的 $\\dfrac{dy}{dx}=?$', back: '$\\dfrac{dy}{dx}=\\dfrac{\\psi\'(t)}{\\varphi\'(t)}$；二阶：$\\dfrac{d^{2}y}{dx^{2}}=\\dfrac{\\frac{d}{dt}\\left(\\frac{dy}{dx}\\right)}{\\frac{dx}{dt}}$（不是 $\\frac{\\psi\'\'(t)}{\\varphi\'\'(t)}$）', tag: '参数方程', link: '/ch02/05-implicit-parametric.html' },
   { ch: 2, front: '$\\left(\\dfrac{u}{v}\\right)\'=?$', back: '$\\dfrac{u\'v-uv\'}{v^{2}}$（分子顺序：分子先导减分母后导）', tag: '求导法则', link: '/ch02/04-derivative-rules-higher-order.html' },
   { ch: 2, front: '微分的定义式？', back: '$\\mathrm{d}y=f\'(x)\\,\\mathrm{d}x$（答案必须带 $\\mathrm{d}x$）', tag: '微分', link: '/ch02/06-differential.html' },
   { ch: 2, front: '凹凸性与拐点分别看几阶导数？', back: '凹凸性看 $f\'\'$ 的符号（$>0$ 凹、$<0$ 凸）；拐点是 $f\'\'$ 变号的点，要写成坐标 $(x_0,f(x_0))$', tag: '凹凸性', link: '/ch02/10-concavity-inflection.html' },

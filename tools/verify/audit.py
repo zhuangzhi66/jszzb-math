@@ -2,12 +2,15 @@
 """Full audit of the knowledge base (all chapters).
 
 Run from the project root:  python tools/verify/audit.py
-  1. every expected page (72 type pages + 8 chapter indexes) exists and is non-trivial;
-  2. every chapter's SymPy verification script passes (exit code 0);
+  1. every expected page (72 type pages + 8 chapter indexes + 8 chapter summaries + mock pages) exists;
+  2. every chapter's SymPy verification script passes (exit code 0), including the mock paper;
   3. page-level answer snippets are present (page_answers.py);
   4. relative markdown links resolve to existing files;
   5. scan for out-of-syllabus keywords (every hit must be reviewed by hand:
-     a hit is acceptable only when the page explicitly says the topic is NOT required).
+     a hit is acceptable only when the page explicitly says the topic is NOT required);
+  6. chapter summaries have the fixed sections, and every formula in them is copied
+     verbatim from the chapter's own pages (summaries must not introduce new math);
+  7. flashcard "看详解" links resolve to existing pages.
 Optional helper checks (structure, KaTeX rendering, markdown-it parsing) live in
 %TEMP%\\zsb_research\\scripts and are run separately when that directory exists.
 """
@@ -45,6 +48,9 @@ PAGES = {
              "05-homogeneous-system", "06-nonhomogeneous-system"],
 }
 
+# Mock exam pages (docs/mock): whole-paper self-test plus per-question solutions.
+MOCK_PAGES = ["paper-01", "solutions-01"]
+
 # Out-of-syllabus topics of the Jiangsu "zhuanzhuanben" exam (see the official syllabus).
 # These are REGEX patterns; look-arounds exclude in-syllabus or incidental matches such as
 # "牛顿-莱布尼茨公式" (required) or "右极限和函数值" (not the word "和函数").
@@ -56,6 +62,21 @@ BANNED = [r"泰勒", r"柯西中值定理", r"斜渐近线", r"根值审敛", r"
           r"范德蒙", r"分块矩阵", r"拉普拉斯定理", r"向量空间", r"线性变换", r"内积", r"施密特", r"正交向量",
           r"夹逼", r"单调有界准则", r"考研"]
 BANNED_RE = [re.compile(p) for p in BANNED]
+
+# Fixed section headings of every chapter summary page (docs/chNN/summary.md).
+SUMMARY_SECTIONS = ["## 一、知识框架", "## 二、必背结论", "## 三、题型与方法对照",
+                    "## 四、易错点清单", "## 五、过关自测"]
+inline_math_re = re.compile(r"(?<!\\)\$([^$\n]+?)\$")
+
+
+def _squash(formula):
+    """Normalise a LaTeX snippet so that only meaning remains: drop spacing and the purely
+    typographic differences (\\dfrac vs \\frac, \\limits, \\left|..\\right| vs \\lvert..\\rvert vs |..|)."""
+    s = formula
+    for a, b in [(r"\left", ""), (r"\right", ""), (r"\limits", ""), (r"\lvert", "|"), (r"\rvert", "|"),
+                 (r"\vert", "|"), (r"\dfrac", r"\frac"), (r"\tfrac", r"\frac")]:
+        s = s.replace(a, b)
+    return re.sub(r"\s+", "", s)
 
 problems = []
 summary = []
@@ -73,11 +94,20 @@ for ch, names in PAGES.items():
     idx = os.path.join("docs", ch, "index.md")
     if not os.path.isfile(idx):
         problems.append(f"MISSING chapter index {idx}")
-summary.append(f"expected type pages: {total_pages} (72) + 8 chapter indexes")
+    summary_path = os.path.join("docs", ch, "summary.md")
+    if not os.path.isfile(summary_path):
+        problems.append(f"MISSING chapter summary {summary_path}")
+for name in MOCK_PAGES:
+    path = os.path.join("docs", "mock", name + ".md")
+    if not os.path.isfile(path):
+        problems.append(f"MISSING mock page {path}")
+    elif os.path.getsize(path) < 2500:
+        problems.append(f"TOO SHORT mock page {path} ({os.path.getsize(path)} bytes)")
+summary.append(f"expected type pages: {total_pages} (72) + 8 chapter indexes + 8 chapter summaries + {len(MOCK_PAGES)} mock pages")
 
-# 2. SymPy verification scripts
-for ch in PAGES:
-    script = os.path.join("tools", "verify", ch + ".py")
+# 2. SymPy verification scripts (chapters + mock paper)
+for script_name in [f"ch{n:02d}" for n in range(1, 9)] + ["mock01"]:
+    script = os.path.join("tools", "verify", script_name + ".py")
     if not os.path.isfile(script):
         problems.append(f"MISSING verification script {script}")
         continue
@@ -94,12 +124,12 @@ summary.append("page_answers.py: " + (run.stdout.strip().splitlines() or ["(no o
 if run.returncode != 0:
     problems.append("page_answers.py reported missing snippets:\n" + run.stdout)
 
-# 4. links + 5. banned keywords
+# 4. links + 5. banned keywords (chapter pages, chapter indexes, summaries, mock pages)
 link_re = re.compile(r"\]\((\.\.?/[^)#\s]+\.md)")
 hits = []
 links = 0
-for ch in PAGES:
-    folder = os.path.join("docs", ch)
+scan_folders = [os.path.join("docs", ch) for ch in PAGES] + [os.path.join("docs", "mock")]
+for folder in scan_folders:
     if not os.path.isdir(folder):
         continue
     for fn in sorted(os.listdir(folder)):
@@ -119,6 +149,41 @@ for ch in PAGES:
                     hits.append(f"{path}:{no}: [{m.group(0)}] {line.strip()[:70]}")
 summary.append(f"relative links checked: {links}")
 summary.append(f"out-of-syllabus keyword hits needing manual review: {len(hits)}")
+
+# 6. chapter summaries: fixed sections, and every formula copied verbatim from the chapter's pages
+formulas = 0
+for ch in PAGES:
+    folder = os.path.join("docs", ch)
+    summary_path = os.path.join(folder, "summary.md")
+    if not os.path.isfile(summary_path):
+        continue
+    text = open(summary_path, encoding="utf-8").read()
+    for sec in SUMMARY_SECTIONS:
+        if sec not in text:
+            problems.append(f"MISSING section '{sec}' in {summary_path}")
+    source = _squash("".join(
+        open(os.path.join(folder, fn), encoding="utf-8").read()
+        for fn in sorted(os.listdir(folder)) if fn.endswith(".md") and fn != "summary.md"))
+    for m in inline_math_re.finditer(text):
+        formula = m.group(1).strip()
+        if len(_squash(formula)) < 6:
+            continue
+        formulas += 1
+        if _squash(formula) not in source:
+            problems.append(f"UNTRACED formula in {summary_path}: ${formula}$")
+summary.append(f"summary formulas traced to chapter pages: {formulas}")
+
+# 7. flashcard links (hard-coded, easy to break when pages are renamed)
+data = open(os.path.join("docs", ".vitepress", "theme", "flashcards-data.mjs"), encoding="utf-8").read()
+card_links = re.findall(r"link: '([^']+)'", data)
+for link in card_links:
+    if not (link.startswith("/ch") and link.endswith(".html")):
+        problems.append(f"BAD flashcard link {link}")
+        continue
+    target = os.path.join("docs", link[1:-5] + ".md")
+    if not os.path.isfile(target):
+        problems.append(f"BROKEN flashcard link {link}")
+summary.append(f"flashcard links checked: {len(card_links)}")
 
 print("\n".join(summary))
 print("\n--- out-of-syllabus keyword hits (review each) ---")

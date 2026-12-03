@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 3.1「原函数与不定积分的概念、基本积分公式」：常见落点 选择题、填空题，常见分值 4 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 3.1 原函数与不定积分的概念、基本积分公式
 
 > ⭐⭐ ｜ 常见落点：选择题、填空题 ｜ 常见分值：4 分
@@ -113,4 +117,4 @@ A. $\int f'(x)\,\mathrm{d}x=f(x)$　　B. $\dfrac{\mathrm{d}}{\mathrm{d}x}\left[
 
 ---
 
-**关联题型**：[3.2 第一类换元法](./02-substitution-first.md)　｜　[3.4 分部积分法](./04-integration-by-parts.md)　｜　切线斜率见 2.3
+**关联题型**：[3.2 第一类换元法（凑微分）](./02-substitution-first.md)　｜　[3.4 分部积分法](./04-integration-by-parts.md)　｜　切线斜率见 [2.3](../ch02/03-tangent-normal-line.md)

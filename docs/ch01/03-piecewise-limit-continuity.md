@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 1.3「分段函数在分界点的极限、连续、可导讨论」：常见落点 选择题、填空题，常见分值 4 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 1.3 分段函数在分界点的极限、连续、可导讨论
 
 > ⭐⭐⭐ ｜ 常见落点：选择题、填空题 ｜ 常见分值：4 分
@@ -119,4 +123,4 @@ $$f(x)=\begin{cases}x^{2}+1, & x\le 0,\\ ax+b, & x>0\end{cases}$$
 
 ---
 
-**关联题型**：[1.4 两个重要极限](./04-two-important-limits.md)　｜　[1.5 等价无穷小替换](./05-equivalent-infinitesimal.md)　｜　分段函数求导详见 2.1
+**关联题型**：[1.4 两个重要极限](./04-two-important-limits.md)　｜　[1.5 等价无穷小替换求极限](./05-equivalent-infinitesimal.md)　｜　分段函数求导详见 [2.1](../ch02/01-derivative-definition.md)

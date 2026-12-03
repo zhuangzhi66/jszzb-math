@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 3.8「牛顿-莱布尼茨公式与定积分的换元、分部积分法」：常见落点 计算题，常见分值 计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 3.8 牛顿-莱布尼茨公式与定积分的换元、分部积分法
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：计算 8 分
@@ -34,7 +38,7 @@ $$\int_{a}^{b}u\,\mathrm{d}v=\left[uv\right]_{a}^{b}-\int_{a}^{b}v\,\mathrm{d}u$
 
 **计算定积分（四步）**
 
-1. 化简被积函数（恒等变形、奇偶性，见 3.6）。
+1. 化简被积函数（恒等变形、奇偶性，见 [3.6](./06-definite-integral-properties.md)）。
 2. 选择方法：换元或分部（选 $u$ 的原则同 3.4）。
 3. 若用换元 $x=\varphi(t)$：同时把上下限换成 $t$ 的上下限。
 4. 用牛顿-莱布尼茨公式算出数值。
@@ -98,4 +102,4 @@ $$\int_{0}^{\pi}x\sin x\,\mathrm{d}x=\left[-x\cos x\right]_{0}^{\pi}+\int_{0}^{\
 
 ---
 
-**关联题型**：[3.3 第二类换元法](./03-substitution-second.md)　｜　[3.4 分部积分法](./04-integration-by-parts.md)　｜　[3.6 定积分的性质与对称性](./06-definite-integral-properties.md)
+**关联题型**：[3.3 第二类换元法：三角代换与根式代换](./03-substitution-second.md)　｜　[3.4 分部积分法](./04-integration-by-parts.md)　｜　[3.6 定积分的性质、几何意义与对称性简化](./06-definite-integral-properties.md)

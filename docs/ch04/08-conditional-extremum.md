@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 4.8「条件极值（拉格朗日乘数法）与最值应用题」：常见落点 综合题，常见分值 10 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.8 条件极值（拉格朗日乘数法）与最值应用题
 
 > ⭐⭐ ｜ 常见落点：综合题 ｜ 常见分值：10 分
@@ -139,4 +143,4 @@ $$\begin{cases}L_{x}=f_{x}(x,y)+\lambda\varphi_{x}(x,y)=0,\\ L_{y}=f_{y}(x,y)+\l
 
 ---
 
-**关联题型**：[4.7 二元函数的无条件极值](./07-unconditional-extremum.md)　｜　[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　一元函数的最值应用见 2.9
+**关联题型**：[4.7 二元函数的无条件极值](./07-unconditional-extremum.md)　｜　[4.2 偏导数的计算](./02-partial-derivatives.md)　｜　一元函数的最值应用见 [2.9](../ch02/09-max-min-application.md)

@@ -22,18 +22,32 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # lastUpdated（页脚“最后更新”）取自 git 提交历史，需要完整克隆
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
 
-      # 仓库不带 package-lock.json（本地用国内镜像安装），
-      # CI 直接从 npm 官方源解析，约 15 秒
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # 依赖从官方 npm 源按 lockfile 精确安装（lockfile 已提交入库）
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+
+      # 内容审计：页面齐全、答案 SymPy 验算、链接有效、超纲扫描、
+      # 小结公式溯源、翻卡链接。部署前把关，任何一项失败都会中止部署。
+      - name: Content audit (SymPy answer verification + link checks)
+        run: |
+          pip install sympy
+          python tools/verify/audit.py
 
       - name: Build VitePress site
         run: npm run docs:build

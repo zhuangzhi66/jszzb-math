@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 2.5「隐函数求导与参数方程求导」：常见落点 填空题、计算题，常见分值 填空 4 分，计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 2.5 隐函数求导与参数方程求导
 
 > ⭐⭐⭐ ｜ 常见落点：填空题、计算题 ｜ 常见分值：填空 4 分，计算 8 分
@@ -97,4 +101,4 @@ $$\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}$$
 
 ---
 
-**关联题型**：[2.4 求导法则与高阶导数](./04-derivative-rules-higher-order.md)　｜　[2.3 切线方程与法线方程](./03-tangent-normal-line.md)　｜　[2.6 微分的计算](./06-differential.md)
+**关联题型**：[2.4 复合函数与四则运算求导、高阶导数](./04-derivative-rules-higher-order.md)　｜　[2.3 切线方程与法线方程](./03-tangent-normal-line.md)　｜　[2.6 微分的计算](./06-differential.md)

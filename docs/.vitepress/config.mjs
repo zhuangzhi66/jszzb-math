@@ -14,8 +14,32 @@ import { fileURLToPath } from 'node:url'
 const docsDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 // ---------------------------------------------------------------------------
+// 线上地址与站点名称：canonical、分享标签、站点地图、JSON-LD 共用，换域名只改这里
+// ---------------------------------------------------------------------------
+const SITE_URL = 'https://zhuangzhi66.github.io/jszzb-math/'
+const SITE_TITLE = '江苏专转本高数知识库'
+const SHARE_DESCRIPTION = '8 章 72 个题型，288 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。'
+
+// ---------------------------------------------------------------------------
+// 表格外包一层可横向滚动的容器（class="table-scroll"，样式见 custom.css）。
+// custom.css 把表格设成了“占满宽度、单元格内换行”，公式密集的表格在手机上
+// 仍可能比屏幕宽；有了这层容器，超宽的表格只在容器内横向滚动，不会把整个
+// 页面撑出横向滚动条。
+// ---------------------------------------------------------------------------
+function wrapTablesInScrollContainer(md) {
+  const defaultRender = (tokens, idx, options, env, self) => self.renderToken(tokens, idx, options)
+  const open = md.renderer.rules.table_open || defaultRender
+  const close = md.renderer.rules.table_close || defaultRender
+  md.renderer.rules.table_open = (tokens, idx, options, env, self) =>
+    '<div class="table-scroll">' + open(tokens, idx, options, env, self)
+  md.renderer.rules.table_close = (tokens, idx, options, env, self) =>
+    close(tokens, idx, options, env, self) + '</div>'
+}
+
+// ---------------------------------------------------------------------------
 // 侧边栏：扫描 docs/chNN/ 自动生成（章 → 题型两级）
 // 新增章节或题型页后无需改代码，构建时自动纳入侧边栏。
+// 章末小结固定命名为 summary.md：按文件名排序时自然排在所有 NN-xxx.md 之后。
 // ---------------------------------------------------------------------------
 const CHAPTERS = [
   ['ch01', '第1章　函数、极限与连续'],
@@ -93,12 +117,14 @@ function cjkTokenize(text) {
 export default defineConfig({
   lang: 'zh-CN',
   base: '/jszzb-math/',
-  title: '江苏专转本高数知识库',
+  title: SITE_TITLE,
   description:
     '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 72 个题型，例题与变式分级配套。',
+  // 页脚显示每页最后一次提交的时间（取自 git 历史；CI 需要 fetch-depth: 0）
+  lastUpdated: true,
 
   // 站点地图：让搜索引擎收录全部页面
-  sitemap: { hostname: 'https://zhuangzhi66.github.io/jszzb-math/' },
+  sitemap: { hostname: SITE_URL },
 
   head: [
     // 主题防闪烁：在 CSS 之前的最早时机读取本地偏好，避免暗色用户先看到白色闪屏
@@ -110,24 +136,23 @@ try {
 } catch (e) {}
 `],
     // SEO 基础
+    // 图标：href 写的是含 base 的完整路径（public/ 下的文件按 base 前缀访问），换 base 时同步改
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/jszzb-math/favicon.svg' }],
+    ['link', { rel: 'apple-touch-icon', href: '/jszzb-math/apple-touch-icon.png' }],
+    // 注意：canonical / og:title / og:description / og:url / twitter:* 不能写死在这里，
+    // 否则全站每一页都声明“首页才是我的规范地址”，搜索引擎可能因此不收录内页。
+    // 这几个标签由下面的 transformPageData 按页生成。
     ['meta', { name: 'keywords', content: '江苏专转本,专转本高数,专转本数学,高等数学,题型,解题方法,江苏专转本高数真题,极限,导数,积分,微分方程,二重积分,无穷级数,线性代数' }],
-    ['link', { rel: 'canonical', href: 'https://zhuangzhi66.github.io/jszzb-math/' }],
-    // Open Graph / 社交分享
+    // Open Graph / 社交分享（全站固定的部分）
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:site_name', content: '江苏专转本高数知识库' }],
+    ['meta', { property: 'og:site_name', content: SITE_TITLE }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
-    ['meta', { property: 'og:title', content: '江苏专转本高数知识库' }],
-    ['meta', { property: 'og:description', content: '8 章 72 个题型，288 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
-    ['meta', { property: 'og:url', content: 'https://zhuangzhi66.github.io/jszzb-math/' }],
-    ['meta', { name: 'twitter:card', content: 'summary' }],
-    ['meta', { name: 'twitter:title', content: '江苏专转本高数知识库' }],
-    ['meta', { name: 'twitter:description', content: '8 章 72 个题型，288 道分级例题与变式题，公式与结论自测，助力江苏专转本备考。' }],
     // JSON-LD 结构化数据（帮助搜索引擎理解站点）
     ['script', { type: 'application/ld+json' }, JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'WebSite',
-      name: '江苏专转本高数知识库',
-      url: 'https://zhuangzhi66.github.io/jszzb-math/',
+      name: SITE_TITLE,
+      url: SITE_URL,
       inLanguage: 'zh-CN',
       description: '江苏省普通高校“专转本”选拔考试高等数学题型与解题方案知识库：8 章 72 个题型，例题与变式分级配套。',
     })],
@@ -141,12 +166,39 @@ if (location.host === 'zhuangzhi66.github.io') {
 }`],
   ],
 
+  // 每个页面报告自己的规范地址与分享信息：内页用“页面标题 | 站点名”，
+  // 摘要优先用 frontmatter 里的 description，没有就用站点级的分享简介。
+  transformPageData(pageData) {
+    const url =
+      SITE_URL +
+      pageData.relativePath
+        .replace(/(^|\/)index\.md$/, '$1') // index.md → 所在目录的地址
+        .replace(/\.md$/, '.html')
+    const isHome = url === SITE_URL
+    const shareTitle = isHome ? SITE_TITLE : `${pageData.title} | ${SITE_TITLE}`
+    const description = pageData.frontmatter.description || SHARE_DESCRIPTION
+    // 页面自己在前言里写的 head 保留，站点级的这几个标签追加在后面
+    pageData.frontmatter.head = [
+      ...(pageData.frontmatter.head || []),
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:title', content: shareTitle }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { property: 'og:image', content: SITE_URL + 'og-image.png' }],
+      ['meta', { name: 'twitter:title', content: shareTitle }],
+      ['meta', { name: 'twitter:description', content: description }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['meta', { name: 'twitter:image', content: SITE_URL + 'og-image.png' }],
+    ]
+  },
+
   // KaTeX 数学公式：@mdit/plugin-katex 同时支持 $...$ 行内与 $$...$$ 行间语法。
   // 注意不要设置 vitepress 的 markdown.math:true——那条路径默认走 MathJax。
   // CSS/字体在 theme/index.js 里引入。
   markdown: {
     config(md) {
       md.use(katex)
+      wrapTablesInScrollContainer(md)
     },
   },
 
@@ -154,16 +206,37 @@ if (location.host === 'zhuangzhi66.github.io') {
     nav: [
       { text: '首页', link: '/' },
       { text: '公式自测', link: '/review/' },
+      { text: '模拟卷', link: '/mock/' },
       { text: '试卷结构', link: '/#试卷结构' },
       { text: '使用指南', link: '/#怎么用这套知识库' },
     ],
 
-    sidebar: [{ text: '首页', link: '/' }, { text: '公式自测', link: '/review/' }, ...sidebar],
+    sidebar: [
+      { text: '首页', link: '/' },
+      { text: '公式自测', link: '/review/' },
+      ...sidebar,
+      // 模拟卷放在全部章节之后：先学完各章题型，再做整卷自测
+      {
+        text: '模拟卷',
+        collapsed: true,
+        items: [
+          { text: '模拟卷说明', link: '/mock/' },
+          { text: '模拟卷（一）· 试题', link: '/mock/paper-01' },
+          { text: '模拟卷（一）· 详解', link: '/mock/solutions-01' },
+        ],
+      },
+    ],
 
     // 顶部本地搜索：离线可用，不需要任何外部服务
     search: {
       provider: 'local',
       options: {
+        // 索引前剔除数学公式：LaTeX 源码对中文搜索没有价值（搜的是词语不是代码），
+        // 剔除后搜索索引明显变小。这个函数会被序列化传给服务端，必须自包含。
+        async _render(src, env, md) {
+          const stripped = src.replace(/\$\$[\s\S]*?\$\$/g, '').replace(/\$[^$\n]*?\$/g, '')
+          return md.render(stripped, env)
+        },
         translations: {
           button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
           modal: {
@@ -186,5 +259,18 @@ if (location.host === 'zhuangzhi66.github.io') {
     darkModeSwitchLabel: '外观',
     sidebarMenuLabel: '目录',
     returnToTopLabel: '回到顶部',
+    // 页脚：最后更新时间 + 在 GitHub 上编辑此页（发现错误可以直接提 PR/Issue）
+    lastUpdatedText: '最后更新',
+    editLink: {
+      pattern: 'https://github.com/zhuangzhi66/jszzb-math/edit/main/docs/:path',
+      text: '发现错误？在 GitHub 上编辑此页',
+    },
+    // 404 页面中文化（主题默认是英文 “PAGE NOT FOUND / Take me home”）
+    notFound: {
+      title: '页面不存在',
+      quote: '地址可能输错了，或者这个页面已经移动。',
+      linkLabel: '返回首页',
+      linkText: '返回首页',
+    },
   },
 })

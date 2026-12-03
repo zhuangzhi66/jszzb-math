@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 1.4「两个重要极限」：常见落点 选择题、填空题；也常作为计算题中的一步，常见分值 4 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 1.4 两个重要极限
 
 > ⭐⭐⭐ ｜ 常见落点：选择题、填空题；也常作为计算题中的一步 ｜ 常见分值：4 分
@@ -32,7 +36,7 @@ $$\lim_{x\to\infty}\left(1+\frac{1}{x}\right)^{x}=e,\qquad \lim_{x\to 0}(1+x)^{\
 
 $$\lim\left[1+\alpha(x)\right]^{\beta(x)}=e^{A}$$
 
-依据：$[1+\alpha(x)]^{\beta(x)}=e^{\beta(x)\ln[1+\alpha(x)]}$，而 $\ln[1+\alpha(x)]\sim\alpha(x)$（等价无穷小，见 1.5）。
+依据：$[1+\alpha(x)]^{\beta(x)}=e^{\beta(x)\ln[1+\alpha(x)]}$，而 $\ln[1+\alpha(x)]\sim\alpha(x)$（等价无穷小，见 [1.5](./05-equivalent-infinitesimal.md)）。
 
 ## 三、实战解题套路
 
@@ -118,4 +122,4 @@ $$\lim_{x\to\infty}\left(\frac{x+2}{x-1}\right)^{x}=\lim_{x\to\infty}\left[\left
 
 ---
 
-**关联题型**：[1.5 等价无穷小替换](./05-equivalent-infinitesimal.md)　｜　[1.7 极限计算大题](./07-limit-computation.md)
+**关联题型**：[1.5 等价无穷小替换求极限](./05-equivalent-infinitesimal.md)　｜　[1.7 极限计算大题](./07-limit-computation.md)

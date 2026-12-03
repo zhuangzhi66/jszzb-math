@@ -1,10 +1,14 @@
+---
+description: 江苏专转本高数题型 4.9「二重积分的概念、性质与交换积分次序」：常见落点 选择题、填空题，常见分值 4 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.9 二重积分的概念、性质与交换积分次序
 
 > ⭐⭐⭐ ｜ 常见落点：选择题、填空题 ｜ 常见分值：4 分
 
 ## 一、考情与题型特征
 
-- **常考形式**：填空题“交换二次积分……的积分次序”；选择题用性质比较大小、估计积分值的范围，或问 $\iint_{D}\mathrm{d}\sigma$ 的值。给出的二次积分内层积不出来时，换次序是计算题的第一步（见 4.10 例 3）。
+- **常考形式**：填空题“交换二次积分……的积分次序”；选择题用性质比较大小、估计积分值的范围，或问 $\iint_{D}\mathrm{d}\sigma$ 的值。给出的二次积分内层积不出来时，换次序是计算题的第一步（见 [4.10](./10-double-integral-cartesian.md) 例 3）。
 - **识别信号**：“交换积分次序”；“估计……的值”“比较……的大小”；二次积分的内层形如 $\int e^{-y^{2}}\,\mathrm{d}y$。
 - **本质**：二次积分就是“先积一条线段，再扫遍整个区域”；交换次序就是把同一块区域换一个方向重新描述。性质题的原则是能不算就不算。
 
@@ -30,7 +34,7 @@ $$\iint_{D}\mathrm{d}\sigma=\sigma$$
 
 其中 $\sigma$ 为 $D$ 的面积。
 
-**3. 二重积分的性质**（与定积分的性质平行，见 3.6）
+**3. 二重积分的性质**（与定积分的性质平行，见 [3.6](../ch03/06-definite-integral-properties.md)）
 
 - 线性：$\iint_{D}\left[k_{1}f(x,y)\pm k_{2}g(x,y)\right]\mathrm{d}\sigma=k_{1}\iint_{D}f\,\mathrm{d}\sigma\pm k_{2}\iint_{D}g\,\mathrm{d}\sigma$。
 - 区域可加：若 $D$ 分成两个区域 $D_{1}$、$D_{2}$，则 $\iint_{D}f\,\mathrm{d}\sigma=\iint_{D_{1}}f\,\mathrm{d}\sigma+\iint_{D_{2}}f\,\mathrm{d}\sigma$。
@@ -39,7 +43,7 @@ $$\iint_{D}\mathrm{d}\sigma=\sigma$$
 
 $$m\sigma\le\iint_{D}f(x,y)\,\mathrm{d}\sigma\le M\sigma$$
 
-- 对称性（详见 4.10）：$D$ 关于 $y$ 轴对称，$f$ 关于 $x$ 为奇函数时积分为 $0$，为偶函数时积分等于 $2\iint_{D_{1}}f\,\mathrm{d}\sigma$（$D_{1}$ 为 $D$ 在 $x\ge0$ 的一半）；$D$ 关于 $x$ 轴对称时对 $y$ 的奇偶性同理。
+- 对称性（详见 [4.10](./10-double-integral-cartesian.md)）：$D$ 关于 $y$ 轴对称，$f$ 关于 $x$ 为奇函数时积分为 $0$，为偶函数时积分等于 $2\iint_{D_{1}}f\,\mathrm{d}\sigma$（$D_{1}$ 为 $D$ 在 $x\ge0$ 的一半）；$D$ 关于 $x$ 轴对称时对 $y$ 的奇偶性同理。
 
 **4. 化为二次积分（直角坐标）**
 
@@ -138,4 +142,4 @@ C 是漏乘面积 $\sigma=2$ 的结果；B 相当于把最大值误取成 $f(0,2
 
 ---
 
-**关联题型**：[4.10 直角坐标下计算二重积分](./10-double-integral-cartesian.md)　｜　[4.11 极坐标下计算二重积分](./11-double-integral-polar.md)　｜　定积分的性质见 3.6
+**关联题型**：[4.10 直角坐标下计算二重积分](./10-double-integral-cartesian.md)　｜　[4.11 极坐标下计算二重积分](./11-double-integral-polar.md)　｜　定积分的性质见 [3.6](../ch03/06-definite-integral-properties.md)

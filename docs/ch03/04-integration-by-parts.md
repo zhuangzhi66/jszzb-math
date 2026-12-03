@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 3.4「分部积分法」：常见落点 计算题，常见分值 计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 3.4 分部积分法
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：计算 8 分
@@ -100,4 +104,4 @@ $$\int e^{x}\sin x\,\mathrm{d}x=\frac{e^{x}(\sin x-\cos x)}{2}+C$$
 
 ---
 
-**关联题型**：[3.2 第一类换元法](./02-substitution-first.md)　｜　[3.8 定积分的换元与分部](./08-definite-integral-methods.md)
+**关联题型**：[3.2 第一类换元法（凑微分）](./02-substitution-first.md)　｜　[3.8 牛顿-莱布尼茨公式与定积分的换元、分部积分法](./08-definite-integral-methods.md)

@@ -1,5 +1,6 @@
 <script setup>
-import { ref, computed, onMounted, watch } from 'vue'
+import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { useRouter, withBase } from 'vitepress'
 import { flashcards, CHAPTER_NAMES } from './flashcards-data.mjs'
 
 // ---------------------------------------------------------------------------
@@ -41,6 +42,14 @@ const chFilter = ref(0) // 0 = 全部
 const tagFilter = ref('') // '' = 全部
 const shuffled = ref(false)
 const order = ref(flashcards.map((_, i) => i))
+
+// ---- 按章直达：/review/?ch=N（各章“本章小结”的公式自测链接带上章号）----
+const router = useRouter()
+function applyChapterFromUrl() {
+  const ch = Number(new URLSearchParams(location.search).get('ch'))
+  // 章号缺省或越界时不改动筛选，保持“全部”
+  if (CHAPTER_NAMES[ch]) chFilter.value = ch
+}
 
 function shuffleOrder() {
   const arr = [...order.value]
@@ -97,6 +106,9 @@ async function renderMath(el) {
 
 onMounted(() => {
   loadProgress()
+  applyChapterFromUrl()
+  // 只改查询串的同路径跳转（浏览器前进/后退）不会重新挂载组件，靠路由钩子同步章号
+  router.onAfterRouteChanged = applyChapterFromUrl
   // 卡片背面公式是客户端动态渲染的：页面静态内容的服务端渲染用不到 katex.min.js，
   // 所以这里从 public/ 目录动态加载渲染引擎 + auto-render（零外部 CDN，离线可用）。
   const base = (import.meta.env.BASE_URL || '/') 
@@ -112,6 +124,10 @@ onMounted(() => {
     if (!window.renderMathInElement) await loadScript(base + 'katex-auto-render.js')
   })()
   ready.then(() => renderMath(document.querySelector('.flash-deck')))
+})
+
+onUnmounted(() => {
+  if (router.onAfterRouteChanged === applyChapterFromUrl) router.onAfterRouteChanged = undefined
 })
 </script>
 
@@ -148,7 +164,16 @@ onMounted(() => {
     <!-- 卡片区 -->
     <div class="flash-deck">
       <div v-for="i in deck" :key="i" class="flash-card" :class="{ flipped: flipped.has(i), mastered: mastered.has(i) }">
-        <div class="flash-inner" @click="flip(i)">
+        <div
+          class="flash-inner"
+          role="button"
+          tabindex="0"
+          :aria-pressed="flipped.has(i)"
+          :aria-label="(flipped.has(i) ? '收起答案' : '查看答案') + '：' + flashcards[i].front"
+          @click="flip(i)"
+          @keydown.enter.prevent="flip(i)"
+          @keydown.space.prevent="flip(i)"
+        >
           <div class="flash-face flash-front">
             <span class="flash-ch">{{ CHAPTER_NAMES[flashcards[i].ch] }}</span>
             <span class="flash-tag">{{ flashcards[i].tag }}</span>
@@ -158,7 +183,7 @@ onMounted(() => {
           <div class="flash-face flash-back">
             <div class="flash-a">{{ flashcards[i].back }}</div>
             <div class="flash-actions" @click.stop>
-              <a class="flash-link" :href="flashcards[i].link">看详解 →</a>
+                  <a class="flash-link" :href="withBase(flashcards[i].link)">看详解 →</a>
               <button class="flash-btn" @click="toggleMastered(i)">
                 {{ mastered.has(i) ? '✓ 已掌握（再点取消）' : '标记掌握' }}
               </button>
@@ -193,6 +218,11 @@ onMounted(() => {
 .flash-inner {
   position: relative; width: 100%; height: 100%; min-height: 170px;
   transition: transform 0.4s; transform-style: preserve-3d;
+}
+.flash-inner:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+  border-radius: 10px;
 }
 .flash-card.flipped .flash-inner { transform: rotateY(180deg); }
 

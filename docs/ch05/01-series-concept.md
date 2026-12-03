@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 5.1「数项级数的概念、性质与常用级数」：常见落点 选择题、填空题，常见分值 4 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 5.1 数项级数的概念、性质与常用级数
 
 > ⭐⭐⭐ ｜ 常见落点：选择题、填空题 ｜ 常见分值：4 分
@@ -25,7 +29,7 @@ $$S_n=\sum\limits_{k=1}^{n}u_k=u_1+u_2+\cdots+u_n$$
 - 若 $\lim\limits_{n\to\infty}S_n=S$ 存在，则称级数**收敛**，$S$ 称为级数的**和**，记作 $\sum\limits_{n=1}^{\infty}u_n=S$；
 - 若 $\{S_n\}$ 没有极限，则称级数**发散**，发散的级数没有和。
 
-级数与部分和数列一一对应：级数收敛当且仅当部分和数列收敛（数列极限见 1.10）。
+级数与部分和数列一一对应：级数收敛当且仅当部分和数列收敛（数列极限见 [1.10](../ch01/10-sequence-limit.md)）。
 
 **2. 级数的基本性质**
 
@@ -47,7 +51,7 @@ $$S_n=\sum\limits_{k=1}^{n}u_k=u_1+u_2+\cdots+u_n$$
 | 调和级数 | $\sum\limits_{n=1}^{\infty}\dfrac{1}{n}=1+\dfrac{1}{2}+\dfrac{1}{3}+\cdots$ | 发散 |
 | p-级数 | $\sum\limits_{n=1}^{\infty}\dfrac{1}{n^{p}}$ | $p>1$ 时收敛；$p\le 1$ 时发散 |
 
-几何级数的结论来自部分和：$\sum\limits_{k=0}^{n}q^{k}=\dfrac{1-q^{n+1}}{1-q}$（$q\ne 1$），当 $\lvert q\rvert<1$ 时 $q^{n+1}\to 0$，部分和趋于 $\dfrac{1}{1-q}$；当 $\lvert q\rvert\ge 1$ 时（$a\ne 0$）通项 $aq^{n}$ 不趋于 $0$。p-级数的结论直接记忆，它是比较审敛法的标尺（见 5.2）。
+几何级数的结论来自部分和：$\sum\limits_{k=0}^{n}q^{k}=\dfrac{1-q^{n+1}}{1-q}$（$q\ne 1$），当 $\lvert q\rvert<1$ 时 $q^{n+1}\to 0$，部分和趋于 $\dfrac{1}{1-q}$；当 $\lvert q\rvert\ge 1$ 时（$a\ne 0$）通项 $aq^{n}$ 不趋于 $0$。p-级数的结论直接记忆，它是比较审敛法的标尺（见 [5.2](./02-positive-series-tests.md)）。
 
 **4. 求和的两个常用手段**
 
@@ -60,7 +64,7 @@ $$S_n=\sum\limits_{k=1}^{n}u_k=u_1+u_2+\cdots+u_n$$
 
 1. 先看通项：$\lim\limits_{n\to\infty}u_n$ 不是 $0$ 或不存在，直接判发散。选择题先用这一步排除选项。
 2. 对照常用级数：几何级数看 $\lvert q\rvert$，p-级数看 $p$ 与 $1$ 的大小，调和级数发散。
-3. 都不是，再按类型选审敛法：正项级数用比较、比值审敛法（见 5.2），交错级数用莱布尼茨审敛法（见 5.3），一般任意项级数见 5.4。
+3. 都不是，再按类型选审敛法：正项级数用比较、比值审敛法（见 [5.2](./02-positive-series-tests.md)），交错级数用莱布尼茨审敛法（见 [5.3](./03-alternating-series.md)），一般任意项级数见 [5.4](./04-absolute-conditional.md)。
 
 **求级数的和（两步）**
 
@@ -113,7 +117,7 @@ A. $\sum\limits_{n=1}^{\infty}(u_n+v_n)$　　B. $\sum\limits_{n=1}^{\infty}(u_n
 
 - A 错。反证：若 $\sum\limits_{n=1}^{\infty}(u_n+v_n)$ 收敛，则 $v_n=(u_n+v_n)-u_n$，由性质“乘常数”“逐项加减”知 $\sum\limits_{n=1}^{\infty}v_n$ 也收敛，与题设矛盾，所以 A 发散。
 - B 错。同理，$\sum\limits_{n=1}^{\infty}(u_n-v_n)$ 也必发散。
-- C 错。$\sum\limits_{n=1}^{\infty}u_nv_n$ 不一定收敛：取 $u_n=\dfrac{1}{2^{n}}$、$v_n=n$，得 $\sum\limits_{n=1}^{\infty}\dfrac{n}{2^{n}}$，收敛（比值审敛法，见 5.2）；取 $u_n=\dfrac{1}{2^{n}}$、$v_n=2^{n}$，得 $\sum\limits_{n=1}^{\infty}1$，发散。
+- C 错。$\sum\limits_{n=1}^{\infty}u_nv_n$ 不一定收敛：取 $u_n=\dfrac{1}{2^{n}}$、$v_n=n$，得 $\sum\limits_{n=1}^{\infty}\dfrac{n}{2^{n}}$，收敛（比值审敛法，见 [5.2](./02-positive-series-tests.md)）；取 $u_n=\dfrac{1}{2^{n}}$、$v_n=2^{n}$，得 $\sum\limits_{n=1}^{\infty}1$，发散。
 - D 对。$\sum\limits_{n=1}^{\infty}\dfrac{1}{2^{n}}$ 是收敛的几何级数（和为 $1$），两个收敛级数逐项相加仍收敛。
 
 故选 **D**。
@@ -139,4 +143,4 @@ A. $\sum\limits_{n=1}^{\infty}(u_n+v_n)$　　B. $\sum\limits_{n=1}^{\infty}(u_n
 
 ---
 
-**关联题型**：[5.2 正项级数的审敛法：比较审敛法与比值审敛法](./02-positive-series-tests.md)　｜　[5.3 交错级数与莱布尼茨审敛法](./03-alternating-series.md)　｜　数列极限的求法见 1.10
+**关联题型**：[5.2 正项级数的审敛法：比较审敛法与比值审敛法](./02-positive-series-tests.md)　｜　[5.3 交错级数与莱布尼茨审敛法](./03-alternating-series.md)　｜　数列极限的求法见 [1.10](../ch01/10-sequence-limit.md)

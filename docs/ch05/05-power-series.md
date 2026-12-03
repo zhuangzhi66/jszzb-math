@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 5.5「幂级数的收敛半径、收敛区间与收敛域」：常见落点 填空题、计算题，常见分值 填空 4 分，计算 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 5.5 幂级数的收敛半径、收敛区间与收敛域
 
 > ⭐⭐⭐ ｜ 常见落点：填空题、计算题 ｜ 常见分值：填空 4 分，计算 8 分
@@ -40,7 +44,7 @@ $$R=\dfrac{1}{\rho}$$
 
 其中 $\rho=0$ 时 $R=+\infty$；$\rho=+\infty$ 时 $R=0$。
 
-依据：对绝对值级数 $\sum\limits_{n=0}^{\infty}\lvert a_nx^{n}\rvert$ 用比值审敛法（见 5.2），相邻两项之比的极限是 $\rho\lvert x\rvert$，它小于 $1$ 即 $\lvert x\rvert<\dfrac{1}{\rho}$ 时收敛，大于 $1$ 即 $\lvert x\rvert>\dfrac{1}{\rho}$ 时发散。
+依据：对绝对值级数 $\sum\limits_{n=0}^{\infty}\lvert a_nx^{n}\rvert$ 用比值审敛法（见 [5.2](./02-positive-series-tests.md)），相邻两项之比的极限是 $\rho\lvert x\rvert$，它小于 $1$ 即 $\lvert x\rvert<\dfrac{1}{\rho}$ 时收敛，大于 $1$ 即 $\lvert x\rvert>\dfrac{1}{\rho}$ 时发散。
 
 **4. 缺项幂级数**
 
@@ -55,7 +59,7 @@ $$R=\dfrac{1}{\rho}$$
 
 **6. 端点处要用的数项级数结论**
 
-把端点代入后得到数项级数，用前面的结论判断：$\sum\limits_{n=1}^{\infty}\dfrac{1}{n^{p}}$（$p>1$ 收敛，$p\le 1$ 发散，见 5.1）、$\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{n^{p}}$（$p>0$ 收敛，见 5.3）、$\sum\limits_{n=1}^{\infty}a^{n}$（$\lvert a\rvert<1$ 收敛，见 5.1）。
+把端点代入后得到数项级数，用前面的结论判断：$\sum\limits_{n=1}^{\infty}\dfrac{1}{n^{p}}$（$p>1$ 收敛，$p\le 1$ 发散，见 [5.1](./01-series-concept.md)）、$\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{n^{p}}$（$p>0$ 收敛，见 [5.3](./03-alternating-series.md)）、$\sum\limits_{n=1}^{\infty}a^{n}$（$\lvert a\rvert<1$ 收敛，见 [5.1](./01-series-concept.md)）。
 
 ## 三、实战解题套路
 

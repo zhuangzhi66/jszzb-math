@@ -15,3 +15,20 @@
   display: table;
   width: 100%;
 }
+
+/* 表格外层容器（config.mjs 注入）：比屏幕宽的表格（公式密集的章末小结）
+   只在容器内横向滚动，不把整个手机页面撑出横向滚动条。
+   上下边距由容器承担，和原来表格自身的边距保持一致 */
+.table-scroll {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.vp-doc .table-scroll > table {
+  margin: 0;
+}
+
+/* 表头不折行：手机宽度下“详见”这类两字表头不会被拆成上下两行 */
+.vp-doc th {
+  white-space: nowrap;
+}

@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 4.10「直角坐标下计算二重积分」：常见落点 计算题，常见分值 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.10 直角坐标下计算二重积分
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：8 分
@@ -86,7 +90,7 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
    $$\iint_{D}e^{-y^{2}}\,\mathrm{d}\sigma=\int_{0}^{1}e^{-y^{2}}\,\mathrm{d}y\int_{0}^{y}\mathrm{d}x=\int_{0}^{1}y e^{-y^{2}}\,\mathrm{d}y$$
 
-   凑微分 $y\,\mathrm{d}y=\dfrac{1}{2}\mathrm{d}\left(y^{2}\right)$（见 3.2）：
+   凑微分 $y\,\mathrm{d}y=\dfrac{1}{2}\mathrm{d}\left(y^{2}\right)$（见 [3.2](../ch03/02-substitution-first.md)）：
 
    $$\int_{0}^{1}y e^{-y^{2}}\,\mathrm{d}y=-\frac{1}{2}\left[e^{-y^{2}}\right]_{0}^{1}=\frac{1}{2}\left(1-\frac{1}{e}\right)$$
 
@@ -111,4 +115,4 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
 ---
 
-**关联题型**：[4.9 二重积分的概念、性质与交换积分次序](./09-double-integral-concept.md)　｜　[4.11 极坐标下计算二重积分](./11-double-integral-polar.md)　｜　定积分的对称性简化见 3.6
+**关联题型**：[4.9 二重积分的概念、性质与交换积分次序](./09-double-integral-concept.md)　｜　[4.11 极坐标下计算二重积分](./11-double-integral-polar.md)　｜　定积分的对称性简化见 [3.6](../ch03/06-definite-integral-properties.md)

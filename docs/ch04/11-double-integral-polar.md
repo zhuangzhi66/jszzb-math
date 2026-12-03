@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 4.11「极坐标下计算二重积分」：常见落点 计算题，常见分值 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 4.11 极坐标下计算二重积分
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：8 分
@@ -41,7 +45,7 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 - **Step 1 判断**：看区域（圆、圆环、扇形）和被积函数（含 $x^{2}+y^{2}$）。（采分点：选用极坐标）
 - **Step 2 定范围**：把边界曲线换成极坐标方程，写出 $\alpha\le\theta\le\beta$，$r_{1}(\theta)\le r\le r_{2}(\theta)$；从原点引一条射线穿过 $D$，先碰到的是下限，后碰到的是上限。（采分点：$\theta$、$r$ 的范围）
 - **Step 3 代公式**：被积函数换成 $r$、$\theta$ 的式子，乘上 $r$，写成“先对 $r$、后对 $\theta$”的二次积分。（采分点：二次积分）
-- **Step 4 计算两次定积分**：对 $r$ 积分时 $\theta$ 当常数（往往要凑微分或分部积分，见 3.2、3.4），再对 $\theta$ 积分。（采分点：结果）
+- **Step 4 计算两次定积分**：对 $r$ 积分时 $\theta$ 当常数（往往要凑微分或分部积分，见 [3.2](../ch03/02-substitution-first.md)、[3.4](../ch03/04-integration-by-parts.md)），再对 $\theta$ 积分。（采分点：结果）
 
 **选填速解**
 
@@ -91,7 +95,7 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 
    $$\iint_{D}\sin\sqrt{x^{2}+y^{2}}\,\mathrm{d}\sigma=\int_{0}^{2\pi}\mathrm{d}\theta\int_{\pi}^{2\pi}r\sin r\,\mathrm{d}r$$
 
-3. 内层用分部积分（见 3.4）：取 $u=r$，$\mathrm{d}v=\sin r\,\mathrm{d}r$，则 $v=-\cos r$，
+3. 内层用分部积分（见 [3.4](../ch03/04-integration-by-parts.md)）：取 $u=r$，$\mathrm{d}v=\sin r\,\mathrm{d}r$，则 $v=-\cos r$，
 
    $$\int_{\pi}^{2\pi}r\sin r\,\mathrm{d}r=\left[-r\cos r+\sin r\right]_{\pi}^{2\pi}=(-2\pi)-\pi=-3\pi$$
 
@@ -119,4 +123,4 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 
 ---
 
-**关联题型**：[4.10 直角坐标下计算二重积分](./10-double-integral-cartesian.md)　｜　[4.9 二重积分的概念、性质与交换积分次序](./09-double-integral-concept.md)　｜　凑微分与分部积分见 3.2、3.4
+**关联题型**：[4.10 直角坐标下计算二重积分](./10-double-integral-cartesian.md)　｜　[4.9 二重积分的概念、性质与交换积分次序](./09-double-integral-concept.md)　｜　凑微分与分部积分见 [3.2](../ch03/02-substitution-first.md)、[3.4](../ch03/04-integration-by-parts.md)

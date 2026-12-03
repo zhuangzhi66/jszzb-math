@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 1.7「极限计算大题」：常见落点 计算题，常见分值 8 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 1.7 极限计算大题
 
 > ⭐⭐⭐ ｜ 常见落点：计算题 ｜ 常见分值：8 分
@@ -22,10 +26,10 @@ $$\lim\frac{f(x)}{g(x)}=\frac{\lim f(x)}{\lim g(x)}\quad\left(\lim g(x)\ne 0\rig
 
 | 未定式 | 转化手段 |
 |---|---|
-| $\dfrac{0}{0}$、$\dfrac{\infty}{\infty}$ | 先用等价无穷小化简乘除因式，再用洛必达法则（见 2.7） |
+| $\dfrac{0}{0}$、$\dfrac{\infty}{\infty}$ | 先用等价无穷小化简乘除因式，再用洛必达法则（见 [2.7](../ch02/07-lhopital.md)） |
 | $\infty-\infty$ | 通分或有理化，化为 $\dfrac{0}{0}$ 或 $\dfrac{\infty}{\infty}$ |
 | $0\cdot\infty$ | 把其中一个因式取倒数移到分母，化为 $\dfrac{0}{0}$ 或 $\dfrac{\infty}{\infty}$ |
-| $1^{\infty}$ | 用第二重要极限（见 1.4） |
+| $1^{\infty}$ | 用第二重要极限（见 [1.4](./04-two-important-limits.md)） |
 
 **3. $x\to\infty$ 时的“抓最高次”**
 
@@ -42,7 +46,7 @@ $\dfrac{\infty}{\infty}$ 型的分式，分子、分母同除以最高次幂，�
 - **Step 3 洛必达**：每次使用前确认仍是 $\dfrac{0}{0}$ 或 $\dfrac{\infty}{\infty}$；分子、分母**分别求导**。（采分点：求导正确）
 - **Step 4 得出结果**：化简后代入；若出现“非零常数除以 $0$”，直接写无穷大，并注意分母的符号。（采分点：结论）
 
-选填题速解见 1.4、1.5：能用等价替换或重要极限一步出结果的，不要动用洛必达法则。
+选填题速解见 [1.4](./04-two-important-limits.md)、[1.5](./05-equivalent-infinitesimal.md)：能用等价替换或重要极限一步出结果的，不要动用洛必达法则。
 
 ## 四、典型例题与避坑指南
 
@@ -108,4 +112,4 @@ $$\lim_{x\to 0}\frac{1-\cos 2x}{x\sin x}=\lim_{x\to 0}\frac{2x^{2}}{x\cdot x}=2$
 
 ---
 
-**关联题型**：[1.4 两个重要极限](./04-two-important-limits.md)　｜　[1.5 等价无穷小替换](./05-equivalent-infinitesimal.md)　｜　洛必达法则详见 2.7
+**关联题型**：[1.4 两个重要极限](./04-two-important-limits.md)　｜　[1.5 等价无穷小替换求极限](./05-equivalent-infinitesimal.md)　｜　洛必达法则详见 [2.7](../ch02/07-lhopital.md)

@@ -1,3 +1,7 @@
+---
+description: 江苏专转本高数题型 2.6「微分的计算」：常见落点 选择题、填空题，常见分值 4 分。附考情识别、核心公式、实战解题套路、三道分级例题与变式题。
+---
+
 # 2.6 微分的计算
 
 > ⭐⭐ ｜ 常见落点：选择题、填空题 ｜ 常见分值：4 分
@@ -94,4 +98,4 @@ $$\mathrm{d}y=\frac{e^{x+y}-y}{x-e^{x+y}}\,\mathrm{d}x$$
 
 ---
 
-**关联题型**：[2.4 求导法则与高阶导数](./04-derivative-rules-higher-order.md)　｜　[2.5 隐函数与参数方程求导](./05-implicit-parametric.md)
+**关联题型**：[2.4 复合函数与四则运算求导、高阶导数](./04-derivative-rules-higher-order.md)　｜　[2.5 隐函数求导与参数方程求导](./05-implicit-parametric.md)
