@@ -85,6 +85,9 @@ $$S_n=\sum\limits_{k=1}^{n}u_k=u_1+u_2+\cdots+u_n$$
 
 A. $\sum\limits_{n=1}^{\infty}\left(\dfrac{3}{2}\right)^{n}$　　B. $\sum\limits_{n=1}^{\infty}\dfrac{n}{n+1}$　　C. $\sum\limits_{n=1}^{\infty}\left(\dfrac{2}{3}\right)^{n}$　　D. $\sum\limits_{n=1}^{\infty}\dfrac{1}{n}$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　逐项对照常用级数：
 
 - A 是几何级数，$\lvert q\rvert=\dfrac{3}{2}>1$，发散；
@@ -94,7 +97,12 @@ A. $\sum\limits_{n=1}^{\infty}\left(\dfrac{3}{2}\right)^{n}$　　B. $\sum\limit
 
 故选 **C**。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　级数 $\sum\limits_{n=1}^{\infty}\dfrac{1}{n(n+1)}$ 的和为　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -109,9 +117,14 @@ A. $\sum\limits_{n=1}^{\infty}\left(\dfrac{3}{2}\right)^{n}$　　B. $\sum\limit
 
 所以该级数收敛，和为 $1$。
 
+</details>
+
 **例 3**（难度：高 · 选择题）　若级数 $\sum\limits_{n=1}^{\infty}u_n$ 收敛，而级数 $\sum\limits_{n=1}^{\infty}v_n$ 发散，则下列级数中必定收敛的是（　）
 
 A. $\sum\limits_{n=1}^{\infty}(u_n+v_n)$　　B. $\sum\limits_{n=1}^{\infty}(u_n-v_n)$　　C. $\sum\limits_{n=1}^{\infty}u_nv_n$　　D. $\sum\limits_{n=1}^{\infty}\left(u_n+\dfrac{1}{2^{n}}\right)$
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　逐项判断：
 
@@ -121,6 +134,8 @@ A. $\sum\limits_{n=1}^{\infty}(u_n+v_n)$　　B. $\sum\limits_{n=1}^{\infty}(u_n
 - D 对。$\sum\limits_{n=1}^{\infty}\dfrac{1}{2^{n}}$ 是收敛的几何级数（和为 $1$），两个收敛级数逐项相加仍收敛。
 
 故选 **D**。
+
+</details>
 
 **⚠ 高频失分点**
 

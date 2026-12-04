@@ -54,13 +54,21 @@ $$\frac{\mathrm{d}y}{\mathrm{d}x}=-\frac{F_{x}}{F_{y}}$$
 
 **例 1**（难度：低 · 填空题）　设 $z=z(x,y)$ 由方程 $x^{2}+y^{2}+z^{2}=4z$ 确定，则 $\dfrac{\partial z}{\partial x}=$　　　，$\dfrac{\partial z}{\partial y}=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　写成 $F=x^{2}+y^{2}+z^{2}-4z=0$，则 $F_x=2x$，$F_y=2y$，$F_z=2z-4$。
 
 $$\frac{\partial z}{\partial x}=-\frac{2x}{2z-4}=\frac{x}{2-z},\qquad \frac{\partial z}{\partial y}=-\frac{2y}{2z-4}=\frac{y}{2-z}$$
 
 （直接求导法：两边对 $x$ 求偏导，$2x+2zz_x=4z_x$，同样解得 $z_x=\dfrac{x}{2-z}$。）
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设 $y=y(x)$ 由方程 $xy-e^{x}+e^{y}=0$ 确定，则 $y'\big|_{x=0}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -71,7 +79,12 @@ $$\frac{\partial z}{\partial x}=-\frac{2x}{2z-4}=\frac{x}{2-z},\qquad \frac{\par
 
 3. 代入 $(0,0)$：$y'\big|_{x=0}=\dfrac{1-0}{0+1}=1$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设 $z=z(x,y)$ 由方程 $e^{z}=xyz$ 确定，求 $\dfrac{\partial z}{\partial x}$、$\dfrac{\partial z}{\partial y}$ 和 $\dfrac{\partial^{2}z}{\partial x^{2}}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -95,6 +108,8 @@ $$\frac{\partial z}{\partial x}=-\frac{2x}{2z-4}=\frac{x}{2-z},\qquad \frac{\par
    所以
 
    $$\frac{\partial^{2}z}{\partial x^{2}}=-\frac{z\left[1+(z-1)^{2}\right]}{x^{2}(z-1)^{3}}=-\frac{z\left(z^{2}-2z+2\right)}{x^{2}(z-1)^{3}}$$
+
+</details>
 
 **⚠ 高频失分点**
 

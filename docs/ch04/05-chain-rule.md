@@ -65,6 +65,9 @@ $$\frac{\partial f_{1}}{\partial y}=x f_{11}+f_{12},\qquad \frac{\partial f_{2}}
 
 **例 1**（难度：低 · 计算题）　设 $z=e^{u}\sin v$，$u=xy$，$v=x+y$，求 $\dfrac{\partial z}{\partial x}$ 和 $\dfrac{\partial z}{\partial y}$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 1. 各段导数：$\dfrac{\partial z}{\partial u}=e^{u}\sin v$，$\dfrac{\partial z}{\partial v}=e^{u}\cos v$；$\dfrac{\partial u}{\partial x}=y$，$\dfrac{\partial v}{\partial x}=1$，$\dfrac{\partial u}{\partial y}=x$，$\dfrac{\partial v}{\partial y}=1$。
@@ -76,7 +79,12 @@ $$\frac{\partial f_{1}}{\partial y}=x f_{11}+f_{12},\qquad \frac{\partial f_{2}}
 
 3. 检验：代入得 $z=e^{xy}\sin(x+y)$，直接对 $x$、$y$ 求偏导，结果相同。
 
+</details>
+
 **例 2**（难度：中 · 计算题）　设 $z=f\left(x^{2}-y^{2},\ e^{xy}\right)$，其中 $f$ 具有一阶连续偏导数，求 $\dfrac{\partial z}{\partial x}$ 和 $\dfrac{\partial z}{\partial y}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -88,7 +96,12 @@ $$\frac{\partial f_{1}}{\partial y}=x f_{11}+f_{12},\qquad \frac{\partial f_{2}}
 
 4. 检验（取 $f(u,v)=u+v$）：$z=x^{2}-y^{2}+e^{xy}$，直接求偏导得 $z_x=2x+ye^{xy}$，$z_y=-2y+xe^{xy}$，与上式一致。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设 $z=f(xy,\ x+y)$，其中 $f$ 具有二阶连续偏导数，求 $\dfrac{\partial z}{\partial x}$、$\dfrac{\partial z}{\partial y}$ 和 $\dfrac{\partial^{2}z}{\partial x\partial y}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -107,6 +120,8 @@ $$\frac{\partial f_{1}}{\partial y}=x f_{11}+f_{12},\qquad \frac{\partial f_{2}}
 4. $f$ 具有二阶连续偏导数，$f_{12}=f_{21}$，合并同类项：
 
    $$\frac{\partial^{2}z}{\partial x\partial y}=f_{1}+xy f_{11}+(x+y)f_{12}+f_{22}$$
+
+</details>
 
 **⚠ 高频失分点**
 

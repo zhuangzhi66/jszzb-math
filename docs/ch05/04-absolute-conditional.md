@@ -76,6 +76,9 @@ $p>1$ 时绝对收敛；$0<p\le 1$ 时条件收敛；$p\le 0$ 时通项不趋于
 
 A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{n^{2}}$　　C. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{n}$　　D. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n^{2}}{n^{2}+1}$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　逐项取绝对值：
 
 - A：$\sum\limits_{n=1}^{\infty}\dfrac{1}{\sqrt{n}}$ 是 $p=\dfrac{1}{2}\le 1$ 的 p-级数，发散，不是绝对收敛；
@@ -85,7 +88,12 @@ A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limit
 
 故选 **B**。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　级数 $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n^{2}+1}}$ 是　　　（填“绝对收敛”“条件收敛”或“发散”）.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -98,7 +106,12 @@ A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limit
 2. 判原级数：它是交错级数，$u_n=\dfrac{1}{\sqrt{n^{2}+1}}$ 随 $n$ 增大而递减，且 $\lim\limits_{n\to\infty}u_n=0$，由莱布尼茨审敛法收敛。
 3. 原级数收敛而绝对值级数发散，所以是条件收敛。
 
+</details>
+
 **例 3**（难度：高 · 填空题）　若级数 $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{n^{p}}$ 条件收敛，则 $p$ 的取值范围是　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　“条件收敛”要同时满足两条：原级数收敛，绝对值级数发散。
 
@@ -107,6 +120,8 @@ A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limit
 3. 两个条件同时成立：$0<p\le 1$。
 
 所以 $p$ 的取值范围是 $(0,1]$。
+
+</details>
 
 **⚠ 高频失分点**
 

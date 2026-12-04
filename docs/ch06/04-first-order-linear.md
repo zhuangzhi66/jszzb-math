@@ -79,6 +79,9 @@ $$\frac{dx}{dy}+P(y)\,x=Q(y)$$
 
 **例 1**（难度：低 · 填空题）　微分方程 $y'+y=e^{-x}$ 的通解为　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$P(x)=1$，两边同乘 $e^{\int 1\,\mathrm{d}x}=e^{x}$：
 
 $$e^{x}y'+e^{x}y=e^{x}e^{-x}=1\qquad\Rightarrow\qquad\left(e^{x}y\right)'=1$$
@@ -87,7 +90,12 @@ $$e^{x}y'+e^{x}y=e^{x}e^{-x}=1\qquad\Rightarrow\qquad\left(e^{x}y\right)'=1$$
 
 $$y=\left(x+C\right)e^{-x}$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求微分方程 $y'-\dfrac{y}{x}=x\sin x$ 满足初始条件 $y\big\vert_{x=\pi}=\pi$ 的特解。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -109,7 +117,12 @@ $$y=\left(x+C\right)e^{-x}$$
 
 所求特解为 $y=-x\cos x$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求微分方程 $y\,\mathrm{d}x+\left(x-y^{3}\right)\mathrm{d}y=0$ 的通解。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -131,6 +144,8 @@ $$y=\left(x+C\right)e^{-x}$$
    $$xy=\frac{y^{4}}{4}+C$$
 
    也可解出 $x=\dfrac{y^{3}}{4}+\dfrac{C}{y}$。
+
+</details>
 
 **⚠ 高频失分点**
 

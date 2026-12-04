@@ -82,6 +82,9 @@ C. 任何 $n$ 维向量都可由 $n$ 维单位向量组线性表示
 
 D. 若 $\beta$ 不能由 $\alpha_{1},\alpha_{2}$ 线性表示，则 $\beta$ 也不能由 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性表示
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　逐项判断：
 
 - A 错。能表示不等于表示式唯一，只有 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性无关时表示式才唯一。例如取
@@ -99,11 +102,16 @@ D. 若 $\beta$ 不能由 $\alpha_{1},\alpha_{2}$ 线性表示，则 $\beta$ 也�
 
 所以选 **C**。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设向量
 
 $$\alpha_{1}=\begin{pmatrix}1\\1\\1\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix}1\\1\\0\end{pmatrix},\qquad\alpha_{3}=\begin{pmatrix}1\\0\\0\end{pmatrix},\qquad\beta=\begin{pmatrix}2\\3\\4\end{pmatrix}$$
 
 则 $\beta$ 由 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性表示的表示式为　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　设 $\beta=x_{1}\alpha_{1}+x_{2}\alpha_{2}+x_{3}\alpha_{3}$，按分量比较：
 
@@ -115,11 +123,16 @@ $$\beta=4\alpha_{1}-\alpha_{2}-\alpha_{3}$$
 
 系数矩阵的行列式等于 $-1\ne0$，方程组有唯一解，所以表示式唯一。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设向量
 
 $$\alpha_{1}=\begin{pmatrix}1\\1\\0\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix}1\\0\\1\end{pmatrix},\qquad\alpha_{3}=\begin{pmatrix}0\\1\\a\end{pmatrix},\qquad\beta=\begin{pmatrix}2\\3\\b\end{pmatrix}$$
 
 讨论 $a,b$ 取何值时：(1) $\beta$ 可由 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性表示，且表示式唯一；(2) $\beta$ 不能由 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性表示；(3) $\beta$ 可由 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性表示，但表示式不唯一，并求出全部表示式.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -144,6 +157,8 @@ $$\alpha_{1}=\begin{pmatrix}1\\1\\0\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix
    此时 $\alpha_{3}=\alpha_{1}-\alpha_{2}$，三个向量线性相关，这正是表示式不唯一的原因。
 
 **结论**：(1) $a\ne-1$；(2) $a=-1$ 且 $b\ne-1$；(3) $a=b=-1$，全部表示式如上。
+
+</details>
 
 **⚠ 高频失分点**
 

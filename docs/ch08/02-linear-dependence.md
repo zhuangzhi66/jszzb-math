@@ -73,13 +73,21 @@ D.
 
 $$\alpha_{1}=\begin{pmatrix}1\\1\\0\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix}0\\1\\1\end{pmatrix}$$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　两个向量线性相关，当且仅当对应分量成比例。A 中 $\alpha_{2}=-2\alpha_{1}$，线性相关。B 中前两个分量之比都是 $2$，但第三个分量之比是 $3$，不成比例，线性无关。C、D 的分量显然不成比例，线性无关。选 **A**。
+
+</details>
 
 **例 2**（难度：中 · 填空题）　设向量
 
 $$\alpha_{1}=\begin{pmatrix}1\\2\\3\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix}2\\3\\4\end{pmatrix},\qquad\alpha_{3}=\begin{pmatrix}3\\5\\t\end{pmatrix}$$
 
 若向量组 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性相关，则 $t=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　3 个三维向量，以它们为列排成方阵 $A$，线性相关 $\iff\det A=0$。
 
@@ -95,9 +103,14 @@ $$A=\begin{pmatrix}1&2&3\\2&3&5\\3&4&t\end{pmatrix}\longrightarrow\begin{pmatrix
 
 $t=7$ 时 $r(A)=2<3$，线性相关；$t\ne7$ 时 $r(A)=3$，线性无关。
 
+</details>
+
 **例 3**（难度：高 · 选择题）　设向量组 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性无关，则下列向量组中线性相关的是（　）
 
 A. $\alpha_{1}+\alpha_{2}$，$\alpha_{2}+\alpha_{3}$，$\alpha_{3}+\alpha_{1}$　　B. $\alpha_{1}$，$\alpha_{1}+\alpha_{2}$，$\alpha_{1}+\alpha_{2}+\alpha_{3}$　　C. $\alpha_{1}-\alpha_{2}$，$\alpha_{2}-\alpha_{3}$，$\alpha_{3}-\alpha_{1}$　　D. $\alpha_{1}+2\alpha_{2}$，$\alpha_{2}+2\alpha_{3}$，$\alpha_{3}+2\alpha_{1}$
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　用定义。对各选项设 $k_{1}\beta_{1}+k_{2}\beta_{2}+k_{3}\beta_{3}=\mathbf{0}$（$\beta_{1},\beta_{2},\beta_{3}$ 是该选项的三个向量），整理成 $\alpha_{1},\alpha_{2},\alpha_{3}$ 的组合；由 $\alpha_{1},\alpha_{2},\alpha_{3}$ 线性无关，组合的系数必须全为零，得到关于 $k_{1},k_{2},k_{3}$ 的方程组。
 
@@ -115,6 +128,8 @@ A. $\alpha_{1}+\alpha_{2}$，$\alpha_{2}+\alpha_{3}$，$\alpha_{3}+\alpha_{1}$�
 - D：得 $k_{1}+2k_{3}=0$，$2k_{1}+k_{2}=0$，$2k_{2}+k_{3}=0$。由前两式 $k_{1}=-2k_{3}$，$k_{2}=4k_{3}$，代入第三式得 $9k_{3}=0$，于是只有零解，线性无关。
 
 选 **C**。
+
+</details>
 
 **⚠ 高频失分点**
 

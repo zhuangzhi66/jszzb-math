@@ -64,6 +64,9 @@ $$\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{n}=1-\dfrac{1}{2}+\dfrac{1}{3}-\d
 
 A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{n}$　　C. $\sum\limits_{n=1}^{\infty}(-1)^{n}\dfrac{1}{n+1}$　　D. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n}{n+1}$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　先看通项是否趋于 $0$：D 的 $u_n=\dfrac{n}{n+1}$，$\lim\limits_{n\to\infty}\dfrac{n}{n+1}=1$，通项在 $-1$ 与 $1$ 附近来回摆动，不趋于 $0$，由收敛的必要条件知发散。再用莱布尼茨审敛法看其余三项：
 
 - A：$u_n=\dfrac{1}{\sqrt{n}}$ 递减，且 $u_n\to 0$，收敛；
@@ -72,7 +75,12 @@ A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limit
 
 故选 **D**。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　级数 $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\ln(n+1)}$ 的敛散性为　　　（填“收敛”或“发散”）.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　这是交错级数，$u_n=\dfrac{1}{\ln(n+1)}$。
 
@@ -83,7 +91,12 @@ A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limit
 
 注意：这里只是级数本身收敛，它并不绝对收敛（绝对收敛与条件收敛见 [5.4](./04-absolute-conditional.md)）。因为 $\ln(n+1)<n+1$，所以 $\dfrac{1}{\ln(n+1)}>\dfrac{1}{n+1}$，而 $\sum\limits_{n=1}^{\infty}\dfrac{1}{n+1}$ 发散。
 
+</details>
+
 **例 3**（难度：高 · 填空题）　级数 $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{\ln n}{n}$ 的敛散性为　　　（填“收敛”或“发散”）.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　这是交错级数，$u_n=\dfrac{\ln n}{n}$。分子、分母都随 $n$ 增大而增大，单调性看不出来，要求导。
 
@@ -95,6 +108,8 @@ A. $\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{1}{\sqrt{n}}$　　B. $\sum\limit
    当 $x>e$ 时 $f'(x)<0$，而 $e<3$，所以从 $n=3$ 起 $u_n>u_{n+1}$。（开头并不递减：$u_1=0<u_2$，但这不影响结论。）
 
 由莱布尼茨审敛法，级数收敛。
+
+</details>
 
 **⚠ 高频失分点**
 

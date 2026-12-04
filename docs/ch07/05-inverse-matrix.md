@@ -87,15 +87,23 @@ $$A=\begin{pmatrix}1&2\\3&5\end{pmatrix}$$
 
 则 $A^{-1}=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$\lvert A\rvert=1\times5-2\times3=-1\ne0$，$A$ 可逆。主对角线互换得 $5$、$1$，副对角线变号得 $-2$、$-3$，再除以行列式：
 
 $$A^{-1}=\frac{1}{-1}\begin{pmatrix}5&-2\\-3&1\end{pmatrix}=\begin{pmatrix}-5&2\\3&-1\end{pmatrix}$$
+
+</details>
 
 **例 2**（难度：中 · 计算题）　设
 
 $$A=\begin{pmatrix}1&1&1\\0&1&1\\1&0&1\end{pmatrix}$$
 
 求 $A^{-1}$。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -137,11 +145,16 @@ $$A=\begin{pmatrix}1&1&1\\0&1&1\\1&0&1\end{pmatrix}$$
 
    $\lvert A\rvert=1$，所以 $A^{-1}=\dfrac{1}{\lvert A\rvert}A^{\ast}=A^{\ast}$，与方法一的结果一致。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设
 
 $$A=\begin{pmatrix}1&1&0\\0&1&1\\1&1&1\end{pmatrix},\qquad B=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad C=\begin{pmatrix}5&4\\3&2\\7&5\end{pmatrix}$$
 
 求满足 $AXB=C$ 的矩阵 $X$。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -170,6 +183,8 @@ $$A=\begin{pmatrix}1&1&0\\0&1&1\\1&1&1\end{pmatrix},\qquad B=\begin{pmatrix}2&1\
    $$X=(A^{-1}C)B^{-1}=\begin{pmatrix}4&3\\1&1\\2&1\end{pmatrix}\begin{pmatrix}1&-1\\-1&2\end{pmatrix}=\begin{pmatrix}1&2\\0&1\\1&0\end{pmatrix}$$
 
 5. 验算：代回原方程，$AXB=C$ 成立。
+
+</details>
 
 **⚠ 高频失分点**
 

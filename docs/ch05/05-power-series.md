@@ -83,13 +83,21 @@ $$R=\dfrac{1}{\rho}$$
 
 **例 1**（难度：低 · 填空题）　幂级数 $\sum\limits_{n=0}^{\infty}\dfrac{x^{n}}{n!}$ 的收敛半径为　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$a_n=\dfrac{1}{n!}$，
 
 $$\rho=\lim\limits_{n\to\infty}\left|\dfrac{a_{n+1}}{a_n}\right|=\lim\limits_{n\to\infty}\dfrac{n!}{(n+1)!}=\lim\limits_{n\to\infty}\dfrac{1}{n+1}=0$$
 
 所以 $R=+\infty$，收敛区间和收敛域都是 $(-\infty,+\infty)$。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　幂级数 $\sum\limits_{n=1}^{\infty}\dfrac{(x-1)^{n}}{n}$ 的收敛域为　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -99,7 +107,12 @@ $$\rho=\lim\limits_{n\to\infty}\left|\dfrac{a_{n+1}}{a_n}\right|=\lim\limits_{n\
    - $x=2$：级数为 $\sum\limits_{n=1}^{\infty}\dfrac{1}{n}$，是调和级数，发散。
 3. 写出收敛域：收敛区间 $(0,2)$ 加上收敛的端点 $x=0$，得 $[0,2)$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求幂级数 $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{n\cdot 4^{n}}x^{2n}$ 的收敛半径、收敛区间与收敛域。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -116,6 +129,8 @@ $$\rho=\lim\limits_{n\to\infty}\left|\dfrac{a_{n+1}}{a_n}\right|=\lim\limits_{n\
 3. 写出收敛域：收敛区间 $(-2,2)$ 加上两个端点，得 $[-2,2]$。
 
 综上，收敛半径 $R=2$，收敛区间为 $(-2,2)$，收敛域为 $[-2,2]$。
+
+</details>
 
 **⚠ 高频失分点**
 

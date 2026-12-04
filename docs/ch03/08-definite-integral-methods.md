@@ -57,17 +57,30 @@ $$\int_{a}^{b}u\,\mathrm{d}v=\left[uv\right]_{a}^{b}-\int_{a}^{b}v\,\mathrm{d}u$
 
 **例 1**（难度：低 · 计算题）　计算 $\int_{0}^{1}\left(x^{2}+e^{x}\right)\mathrm{d}x$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　原函数是 $\dfrac{x^{3}}{3}+e^{x}$，所以
 
 $$\int_{0}^{1}\left(x^{2}+e^{x}\right)\mathrm{d}x=\left[\frac{x^{3}}{3}+e^{x}\right]_{0}^{1}=\left(\frac{1}{3}+e\right)-(0+1)=e-\frac{2}{3}$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　计算 $\int_{0}^{\pi}x\sin x\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　被积函数是“幂 $\times$ 三角”，用分部积分法：取 $u=x$，$\mathrm{d}v=\sin x\,\mathrm{d}x$，则 $v=-\cos x$。
 
 $$\int_{0}^{\pi}x\sin x\,\mathrm{d}x=\left[-x\cos x\right]_{0}^{\pi}+\int_{0}^{\pi}\cos x\,\mathrm{d}x=\left(-\pi\cos\pi-0\right)+\left[\sin x\right]_{0}^{\pi}=\pi+0=\pi$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　计算 $\int_{0}^{4}\dfrac{x}{1+\sqrt{x}}\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -80,6 +93,8 @@ $$\int_{0}^{\pi}x\sin x\,\mathrm{d}x=\left[-x\cos x\right]_{0}^{\pi}+\int_{0}^{\
 4. 把假分式化简：$\dfrac{2t^{3}}{1+t}=2\left(t^{2}-t+1\right)-\dfrac{2}{1+t}$，所以
 
    $$\int_{0}^{2}\left[2\left(t^{2}-t+1\right)-\frac{2}{1+t}\right]\mathrm{d}t=\left[\frac{2t^{3}}{3}-t^{2}+2t-2\ln(1+t)\right]_{0}^{2}=\frac{16}{3}-4+4-2\ln 3=\frac{16}{3}-2\ln 3$$
+
+</details>
 
 **⚠ 高频失分点**
 

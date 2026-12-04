@@ -62,6 +62,9 @@ $$\int f(x)\,\mathrm{d}x=\int f[\varphi(t)]\varphi'(t)\,\mathrm{d}t$$
 
 **例 1**（难度：低 · 计算题）　求 $\int\dfrac{\mathrm{d}x}{1+\sqrt{x}}$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　令 $t=\sqrt{x}$，则 $x=t^{2}$（$t\ge 0$），$\mathrm{d}x=2t\,\mathrm{d}t$：
 
 $$\int\frac{\mathrm{d}x}{1+\sqrt{x}}=\int\frac{2t}{1+t}\,\mathrm{d}t=2\int\frac{(1+t)-1}{1+t}\,\mathrm{d}t=2\int\left(1-\frac{1}{1+t}\right)\mathrm{d}t=2t-2\ln(1+t)+C$$
@@ -70,7 +73,12 @@ $$\int\frac{\mathrm{d}x}{1+\sqrt{x}}=\int\frac{2t}{1+t}\,\mathrm{d}t=2\int\frac{
 
 $$\int\frac{\mathrm{d}x}{1+\sqrt{x}}=2\sqrt{x}-2\ln\left(1+\sqrt{x}\right)+C$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求 $\int\sqrt{4-x^{2}}\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　含 $\sqrt{a^{2}-x^{2}}$（$a=2$）。令 $x=2\sin t$，$t\in\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$，则 $\mathrm{d}x=2\cos t\,\mathrm{d}t$，$\sqrt{4-x^{2}}=2\cos t$：
 
@@ -80,7 +88,12 @@ $$\int\sqrt{4-x^{2}}\,\mathrm{d}x=\int 2\cos t\cdot 2\cos t\,\mathrm{d}t=4\int\c
 
 $$\int\sqrt{4-x^{2}}\,\mathrm{d}x=2\arcsin\frac{x}{2}+\frac{x}{2}\sqrt{4-x^{2}}+C$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求 $\int\dfrac{\mathrm{d}x}{x^{2}\sqrt{1+x^{2}}}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　含 $\sqrt{a^{2}+x^{2}}$（$a=1$）。令 $x=\tan t$，$t\in\left(0,\dfrac{\pi}{2}\right)$（以 $x>0$ 为例），则 $\mathrm{d}x=\sec^{2}t\,\mathrm{d}t$，$\sqrt{1+x^{2}}=\sec t$：
 
@@ -89,6 +102,8 @@ $$\int\frac{\mathrm{d}x}{x^{2}\sqrt{1+x^{2}}}=\int\frac{\sec^{2}t\,\mathrm{d}t}{
 回代：$\tan t=x$，即对边为 $x$、邻边为 $1$，斜边为 $\sqrt{1+x^{2}}$，所以 $\sin t=\dfrac{x}{\sqrt{1+x^{2}}}$。于是
 
 $$\int\frac{\mathrm{d}x}{x^{2}\sqrt{1+x^{2}}}=-\frac{\sqrt{1+x^{2}}}{x}+C$$
+
+</details>
 
 **⚠ 高频失分点**
 

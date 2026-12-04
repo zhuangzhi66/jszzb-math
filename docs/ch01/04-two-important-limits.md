@@ -63,11 +63,19 @@ $$\lim\left[1+\alpha(x)\right]^{\beta(x)}=e^{A}$$
 
 **例 1**（难度：低 · 填空题）　$\lim\limits_{x\to 0}\dfrac{\sin 3x}{\tan 2x}=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$\dfrac{0}{0}$ 型。分子、分母各自凑成“方框一致”的形式：
 
 $$\lim_{x\to 0}\frac{\sin 3x}{\tan 2x}=\lim_{x\to 0}\frac{\dfrac{\sin 3x}{3x}\cdot 3x}{\dfrac{\tan 2x}{2x}\cdot 2x}=\frac{3}{2}$$
 
+</details>
+
 **例 2**（难度：中 · 填空题）　$\lim\limits_{x\to\infty}\left(\dfrac{x+2}{x-1}\right)^{x}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -86,7 +94,12 @@ $$\lim_{x\to 0}\frac{\sin 3x}{\tan 2x}=\lim_{x\to 0}\frac{\dfrac{\sin 3x}{3x}\cd
 
 $$\lim_{x\to\infty}\left(\frac{x+2}{x-1}\right)^{x}=\lim_{x\to\infty}\left[\left(1+\frac{3}{x-1}\right)^{\frac{x-1}{3}}\right]^{\frac{3x}{x-1}}=e^{3}$$
 
+</details>
+
 **例 3**（难度：高 · 填空题）　已知 $\lim\limits_{x\to\infty}\left(\dfrac{x+c}{x-c}\right)^{x}=4$，则 $c=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　反向题：先用 $c$ 表示左边的极限（$1^{\infty}$ 型），再解方程。
 
@@ -100,6 +113,8 @@ $$\lim_{x\to\infty}\left(\frac{x+2}{x-1}\right)^{x}=\lim_{x\to\infty}\left[\left
 
 3. 所以左边 $=e^{2c}$。
 4. 由 $e^{2c}=4$ 得 $2c=\ln 4$，所以 $c=\dfrac{\ln 4}{2}=\ln 2$。
+
+</details>
 
 **⚠ 高频失分点**
 

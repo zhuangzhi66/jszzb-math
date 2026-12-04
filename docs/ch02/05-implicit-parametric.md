@@ -51,9 +51,17 @@ $1-\cos t=2\sin^{2}\dfrac{t}{2}$，$\sin t=2\sin\dfrac{t}{2}\cos\dfrac{t}{2}$，
 
 **例 1**（难度：低 · 填空题）　由方程 $x^{2}+y^{2}=4$ 确定的隐函数 $y=y(x)$ 的导数 $y'=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　两边对 $x$ 求导，$y^{2}$ 是 $x$ 的复合函数：$2x+2y\,y'=0$，解得 $y'=-\dfrac{x}{y}$。
 
+</details>
+
 **例 2**（难度：中 · 计算题）　设 $y=y(x)$ 由方程 $e^{y}+xy-e=0$ 确定，求 $\dfrac{dy}{dx}\Big|_{x=0}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -62,11 +70,16 @@ $1-\cos t=2\sin^{2}\dfrac{t}{2}$，$\sin t=2\sin\dfrac{t}{2}\cos\dfrac{t}{2}$，
 3. 解出 $y'$：$y'=-\dfrac{y}{e^{y}+x}$。
 4. 代入 $(0,1)$：$\dfrac{dy}{dx}\Big|_{x=0}=-\dfrac{1}{e+0}=-\dfrac{1}{e}$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设函数 $y=y(x)$ 由参数方程
 
 $$\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}$$
 
 确定，求 $\dfrac{dy}{dx}$ 与 $\dfrac{d^{2}y}{dx^{2}}$（$t\ne 2k\pi$，$k$ 为整数）。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -79,6 +92,8 @@ $$\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}$$
 2. 二阶导数：先对 $t$ 求导，再除以 $\dfrac{dx}{dt}$：
 
    $$\frac{d^{2}y}{dx^{2}}=\frac{\dfrac{d}{dt}\left(\cot\dfrac{t}{2}\right)}{\dfrac{dx}{dt}}=\frac{-\dfrac{1}{2}\csc^{2}\dfrac{t}{2}}{2\sin^{2}\dfrac{t}{2}}=-\frac{1}{4\sin^{4}\dfrac{t}{2}}$$
+
+</details>
 
 **⚠ 高频失分点**
 

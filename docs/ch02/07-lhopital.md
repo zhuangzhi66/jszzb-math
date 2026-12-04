@@ -57,6 +57,9 @@ $\dfrac{\infty}{\infty}$ 型有同样的结论，只需把条件 1 换成 $\lim 
 
 **例 1**（难度：低 · 计算题）　求 $\lim\limits_{x\to 0}\dfrac{x-\ln(1+x)}{x^{2}}$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 1. 验型：分子 $x-\ln(1+x)\to 0$，分母 $\to 0$，是 $\dfrac{0}{0}$ 型。
@@ -68,7 +71,12 @@ $\dfrac{\infty}{\infty}$ 型有同样的结论，只需把条件 1 换成 $\lim 
 
    $$\lim_{x\to 0}\frac{\dfrac{x}{1+x}}{2x}=\lim_{x\to 0}\frac{1}{2(1+x)}=\frac{1}{2}$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求 $\lim\limits_{x\to 0}\dfrac{\tan x-x}{x^{3}}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -81,7 +89,12 @@ $\dfrac{\infty}{\infty}$ 型有同样的结论，只需把条件 1 换成 $\lim 
 
    $$\lim_{x\to 0}\frac{\tan^{2}x}{3x^{2}}=\lim_{x\to 0}\frac{x^{2}}{3x^{2}}=\frac{1}{3}$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求 $\lim\limits_{x\to 0}\dfrac{x^{2}\sin\dfrac{1}{x}}{\sin x}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -96,6 +109,8 @@ $\dfrac{\infty}{\infty}$ 型有同样的结论，只需把条件 1 换成 $\lim 
 
    第一个因式是“无穷小乘有界函数”，$\left|x\sin\dfrac{1}{x}\right|\le|x|\to 0$；第二个因式趋于 $1$。
 3. 所以原式 $=0\times 1=0$。
+
+</details>
 
 **⚠ 高频失分点**
 

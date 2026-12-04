@@ -54,11 +54,19 @@ $$\int_{-\infty}^{+\infty}f(x)\,\mathrm{d}x=\int_{-\infty}^{c}f(x)\,\mathrm{d}x+
 
 **例 1**（难度：低 · 填空题）　$\int_{1}^{+\infty}\dfrac{\mathrm{d}x}{x^{2}}=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 $$\int_{1}^{+\infty}\frac{\mathrm{d}x}{x^{2}}=\lim_{b\to+\infty}\int_{1}^{b}\frac{\mathrm{d}x}{x^{2}}=\lim_{b\to+\infty}\left[-\frac{1}{x}\right]_{1}^{b}=\lim_{b\to+\infty}\left(1-\frac{1}{b}\right)=1$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　计算 $\int_{0}^{+\infty}x e^{-x}\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -70,13 +78,20 @@ $$\int_{1}^{+\infty}\frac{\mathrm{d}x}{x^{2}}=\lim_{b\to+\infty}\int_{1}^{b}\fra
 
    $$\int_{0}^{+\infty}x e^{-x}\,\mathrm{d}x=\lim_{b\to+\infty}\left(1-b e^{-b}-e^{-b}\right)=1$$
 
+</details>
+
 **例 3**（难度：高 · 填空题）　反常积分 $\int_{-\infty}^{+\infty}\dfrac{2x}{1+x^{2}}\,\mathrm{d}x$　　　（填“收敛”或“发散”）.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　被积函数是奇函数，但积分区间是无穷区间，不能直接写 $0$。以 $0$ 为分点拆成两半：
 
 $$\int_{0}^{+\infty}\frac{2x}{1+x^{2}}\,\mathrm{d}x=\lim_{b\to+\infty}\left[\ln\left(1+x^{2}\right)\right]_{0}^{b}=\lim_{b\to+\infty}\ln\left(1+b^{2}\right)=+\infty$$
 
 右半部分发散，所以原反常积分发散。
+
+</details>
 
 **⚠ 高频失分点**
 

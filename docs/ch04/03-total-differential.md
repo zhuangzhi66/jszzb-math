@@ -78,11 +78,19 @@ $$\mathrm{d}\left[f(u,v)\right]=\frac{\partial f}{\partial u}\mathrm{d}u+\frac{\
 
 **例 1**（难度：低 · 填空题）　设 $z=x^{2}y^{3}$，则 $\mathrm{d}z=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$z_x=2xy^{3}$，$z_y=3x^{2}y^{2}$，所以
 
 $$\mathrm{d}z=2xy^{3}\,\mathrm{d}x+3x^{2}y^{2}\,\mathrm{d}y$$
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设 $z=e^{x^{2}+y^{2}}$，则 $\mathrm{d}z\big|_{(1,1)}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　先求偏导数：$z_x=2xe^{x^{2}+y^{2}}$，$z_y=2ye^{x^{2}+y^{2}}$，所以
 
@@ -92,7 +100,12 @@ $$\mathrm{d}z=2e^{x^{2}+y^{2}}\left(x\,\mathrm{d}x+y\,\mathrm{d}y\right)$$
 
 $$\mathrm{d}z\big|_{(1,1)}=2e^{2}\left(\mathrm{d}x+\mathrm{d}y\right)$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设 $z=\arctan\dfrac{x+y}{1-xy}$，求 $\mathrm{d}z$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　设 $u=\dfrac{x+y}{1-xy}$。
 
@@ -119,6 +132,8 @@ $$\frac{\partial u}{\partial x}=\frac{(1-xy)+(x+y)y}{(1-xy)^{2}}=\frac{1+y^{2}}{
 $$\frac{\partial z}{\partial x}=\frac{1}{1+u^{2}}\cdot\frac{\partial u}{\partial x}=\frac{(1-xy)^{2}}{(1+x^{2})(1+y^{2})}\cdot\frac{1+y^{2}}{(1-xy)^{2}}=\frac{1}{1+x^{2}}$$
 
 同理 $\dfrac{\partial z}{\partial y}=\dfrac{1}{1+y^{2}}$，于是 $\mathrm{d}z=\dfrac{\mathrm{d}x}{1+x^{2}}+\dfrac{\mathrm{d}y}{1+y^{2}}$，两种方法结果一致。
+
+</details>
 
 **⚠ 高频失分点**
 

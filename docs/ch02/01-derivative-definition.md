@@ -53,19 +53,32 @@ $$\lim_{h\to 0}\frac{f(x_0+kh)-f(x_0)}{h}=k\,f'(x_0),\qquad \lim_{h\to 0}\frac{f
 
 A. $2$　　B. $3$　　C. $\dfrac{1}{2}$　　D. $4$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　分子增量是 $2h$，分母是 $h$。凑成增量比：
 
 $$\lim_{h\to 0}\frac{f(x_0+2h)-f(x_0)}{h}=\lim_{h\to 0}\frac{f(x_0+2h)-f(x_0)}{2h}\cdot 2=2f'(x_0)=4$$
 
 故选 **D**。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设 $f'(1)=3$，则 $\lim\limits_{x\to 1}\dfrac{f(x)-f(1)}{x^{2}-1}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　分母不是 $x-1$，先因式分解，再分离增量比：
 
 $$\lim_{x\to 1}\frac{f(x)-f(1)}{x^{2}-1}=\lim_{x\to 1}\frac{f(x)-f(1)}{x-1}\cdot\frac{1}{x+1}=f'(1)\cdot\frac{1}{2}=\frac{3}{2}$$
 
+</details>
+
 **例 3**（难度：高 · 填空题）　设 $f(0)=0$，$f'(0)=2$，则 $\lim\limits_{x\to 0}\dfrac{f(1-\cos x)}{x^{2}}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　$f(1-\cos x)$ 的增量是复合的 $1-\cos x$，且 $x\to 0$ 时 $1-\cos x\to 0$。把它看作 $t$，并用 $f(0)=0$ 补出增量比：
 
@@ -77,6 +90,8 @@ $$\frac{f(1-\cos x)}{x^{2}}=\frac{f(1-\cos x)-f(0)}{1-\cos x}\cdot\frac{1-\cos x
 所以
 
 $$\lim_{x\to 0}\frac{f(1-\cos x)}{x^{2}}=2\cdot\frac{1}{2}=1$$
+
+</details>
 
 **⚠ 高频失分点**
 

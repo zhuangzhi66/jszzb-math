@@ -59,15 +59,23 @@ description: 江苏专转本高数题型 1.6「无穷小的比较与阶的确定
 
 A. 高阶无穷小　　B. 低阶无穷小　　C. 同阶但不等价的无穷小　　D. 等价无穷小
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　算比值，用 $1-\cos x\sim\dfrac{x^{2}}{2}$：
 
 $$\lim_{x\to 0}\frac{1-\cos x}{x}=\lim_{x\to 0}\frac{\dfrac{x^{2}}{2}}{x}=\lim_{x\to 0}\frac{x}{2}=0$$
 
 极限为 $0$，分子是分母的高阶无穷小，选 **A**。
 
+</details>
+
 **例 2**（难度：中 · 选择题）　当 $x\to 0$ 时，$x^{2}-\sin x$ 是 $x$ 的（　）
 
 A. 高阶无穷小　　B. 低阶无穷小　　C. 同阶但不等价的无穷小　　D. 等价无穷小
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　算比值。分子是减法，不能整体替换，拆成两项分别求极限：
 
@@ -75,7 +83,12 @@ $$\lim_{x\to 0}\frac{x^{2}-\sin x}{x}=\lim_{x\to 0}\left(x-\frac{\sin x}{x}\righ
 
 极限是非零常数且不等于 $1$，所以是同阶但不等价的无穷小，选 **C**。
 
+</details>
+
 **例 3**（难度：高 · 填空题）　当 $x\to 0$ 时，$x-\sin x$ 是 $x$ 的　　　阶无穷小.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　“$k$ 阶”指比值 $\lim\dfrac{x-\sin x}{x^{k}}$ 为非零常数。
 
@@ -85,6 +98,8 @@ $$\lim_{x\to 0}\frac{x^{2}-\sin x}{x}=\lim_{x\to 0}\left(x-\frac{\sin x}{x}\righ
    $$\lim_{x\to 0}\frac{x-\sin x}{x^{3}}=\lim_{x\to 0}\frac{1-\cos x}{3x^{2}}=\lim_{x\to 0}\frac{\dfrac{x^{2}}{2}}{3x^{2}}=\frac{1}{6}$$
 
 3. 极限是非零常数 $\dfrac{1}{6}$，所以 $x-\sin x$ 是 $x$ 的 **3** 阶无穷小。
+
+</details>
 
 **⚠ 高频失分点**
 

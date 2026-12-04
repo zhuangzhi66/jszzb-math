@@ -55,17 +55,30 @@ $$\int u v'\,\mathrm{d}x=uv-\int u'v\,\mathrm{d}x$$
 
 **例 1**（难度：低 · 计算题）　求 $\int x e^{x}\,\mathrm{d}x$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　“幂 $\times$ 指数”，幂函数在前，取 $u=x$，$\mathrm{d}v=e^{x}\mathrm{d}x$，则 $\mathrm{d}u=\mathrm{d}x$，$v=e^{x}$：
 
 $$\int x e^{x}\,\mathrm{d}x=x e^{x}-\int e^{x}\,\mathrm{d}x=x e^{x}-e^{x}+C=(x-1)e^{x}+C$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求 $\int x\ln x\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　“幂 $\times$ 对数”，对数在前，取 $u=\ln x$，$\mathrm{d}v=x\,\mathrm{d}x$，则 $\mathrm{d}u=\dfrac{\mathrm{d}x}{x}$，$v=\dfrac{x^{2}}{2}$：
 
 $$\int x\ln x\,\mathrm{d}x=\frac{x^{2}}{2}\ln x-\int\frac{x^{2}}{2}\cdot\frac{\mathrm{d}x}{x}=\frac{x^{2}}{2}\ln x-\frac{1}{2}\int x\,\mathrm{d}x=\frac{x^{2}}{2}\ln x-\frac{x^{2}}{4}+C$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求 $\int e^{x}\sin x\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　“指数 $\times$ 三角”，两次分部都取 $u=e^{x}$。第一次：$u=e^{x}$，$\mathrm{d}v=\sin x\,\mathrm{d}x$，则 $v=-\cos x$：
 
@@ -82,6 +95,8 @@ $$I=-e^{x}\cos x+e^{x}\sin x-I,\qquad 2I=e^{x}(\sin x-\cos x)$$
 所以
 
 $$\int e^{x}\sin x\,\mathrm{d}x=\frac{e^{x}(\sin x-\cos x)}{2}+C$$
+
+</details>
 
 **⚠ 高频失分点**
 

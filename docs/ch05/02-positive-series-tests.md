@@ -87,6 +87,9 @@ $$\lim\limits_{n\to\infty}\dfrac{u_{n+1}}{u_n}=\rho$$
 
 A. $\sum\limits_{n=1}^{\infty}\dfrac{2^{n}}{n!}$　　B. $\sum\limits_{n=1}^{\infty}\dfrac{3^{n}}{n^{2}}$　　C. $\sum\limits_{n=1}^{\infty}\dfrac{n!}{2^{n}}$　　D. $\sum\limits_{n=1}^{\infty}\dfrac{n+1}{n^{2}}$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　前三项含 $n!$ 或 $a^{n}$，用比值审敛法：
 
 - A：$\rho=\lim\limits_{n\to\infty}\dfrac{2^{n+1}}{(n+1)!}\cdot\dfrac{n!}{2^{n}}=\lim\limits_{n\to\infty}\dfrac{2}{n+1}=0<1$，收敛；
@@ -96,9 +99,14 @@ A. $\sum\limits_{n=1}^{\infty}\dfrac{2^{n}}{n!}$　　B. $\sum\limits_{n=1}^{\in
 
 故选 **A**。
 
+</details>
+
 **例 2**（难度：中 · 选择题）　下列级数中收敛的是（　）
 
 A. $\sum\limits_{n=1}^{\infty}\sin\dfrac{1}{n}$　　B. $\sum\limits_{n=1}^{\infty}\dfrac{1}{\sqrt{n(n+1)}}$　　C. $\sum\limits_{n=1}^{\infty}\dfrac{n+1}{n^{3}+n}$　　D. $\sum\limits_{n=1}^{\infty}\ln\left(1+\dfrac{1}{n}\right)$
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　四项都不含 $n!$、$a^{n}$，用比较审敛法的极限形式，标尺取 p-级数：
 
@@ -109,7 +117,12 @@ A. $\sum\limits_{n=1}^{\infty}\sin\dfrac{1}{n}$　　B. $\sum\limits_{n=1}^{\inf
 
 故选 **C**。（C 也可用不等式形式：分子 $n+1\le 2n$、分母 $n^{3}+n>n^{3}$，所以 $\dfrac{n+1}{n^{3}+n}<\dfrac{2n}{n^{3}}=\dfrac{2}{n^{2}}$，而 $\sum\limits_{n=1}^{\infty}\dfrac{2}{n^{2}}$ 收敛。）
 
+</details>
+
 **例 3**（难度：高 · 填空题）　若级数 $\sum\limits_{n=1}^{\infty}\dfrac{a^{n}}{n^{2}}$（$a>0$）收敛，则 $a$ 的取值范围是　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　这是含参数的正项级数，用比值审敛法：
 
@@ -121,6 +134,8 @@ A. $\sum\limits_{n=1}^{\infty}\sin\dfrac{1}{n}$　　B. $\sum\limits_{n=1}^{\inf
 3. $a=1$ 时 $\rho=1$，比值审敛法失效。代回原级数得 $\sum\limits_{n=1}^{\infty}\dfrac{1}{n^{2}}$，是 $p=2>1$ 的 p-级数，收敛。
 
 综上，级数收敛当且仅当 $0<a\le 1$，即 $a$ 的取值范围是 $(0,1]$。
+
+</details>
 
 **⚠ 高频失分点**
 

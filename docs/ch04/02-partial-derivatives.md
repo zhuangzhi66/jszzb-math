@@ -66,6 +66,9 @@ $\dfrac{\partial^{2}z}{\partial x\partial y}$（记作 $z_{xy}$、$f_{xy}$）是
 
 **例 1**（难度：低 · 填空题）　设 $z=x^{3}y^{2}-xy+y^{3}$，则 $\dfrac{\partial z}{\partial x}=$　　　，$\dfrac{\partial z}{\partial y}=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　对 $x$ 求偏导，$y$ 看成常数：$x^{3}y^{2}$、$-xy$ 对 $x$ 的导数分别是 $3x^{2}y^{2}$、$-y$，$y^{3}$ 是常数，导数为 $0$：
 
 $$\frac{\partial z}{\partial x}=3x^{2}y^{2}-y$$
@@ -74,7 +77,12 @@ $$\frac{\partial z}{\partial x}=3x^{2}y^{2}-y$$
 
 $$\frac{\partial z}{\partial y}=2x^{3}y-x+3y^{2}$$
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设 $z=\arctan\dfrac{y}{x}$，则 $\dfrac{\partial z}{\partial x}=$　　　，$\dfrac{\partial z}{\partial y}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　外层 $\arctan u$ 的导数是 $\dfrac{1}{1+u^{2}}$，再乘上内层 $u=\dfrac{y}{x}$ 对相应变量的导数（见 [2.4](../ch02/04-derivative-rules-higher-order.md)）。
 
@@ -88,7 +96,12 @@ $$\frac{\partial z}{\partial y}=\frac{1}{1+\left(\dfrac{y}{x}\right)^{2}}\cdot\f
 
 两步化简都用 $1+\left(\dfrac{y}{x}\right)^{2}=\dfrac{x^{2}+y^{2}}{x^{2}}$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设 $z=x^{y}$（$x>0$），求 $z$ 的全部一阶、二阶偏导数，并求 $\dfrac{\partial^{2}z}{\partial x\partial y}\Big|_{(e,2)}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -113,6 +126,8 @@ $$\frac{\partial z}{\partial y}=\frac{1}{1+\left(\dfrac{y}{x}\right)^{2}}\cdot\f
 5. 代入 $(e,2)$：$x=e$ 时 $\ln x=1$，$e^{2-1}=e$，
 
    $$\frac{\partial^{2}z}{\partial x\partial y}\Big|_{(e,2)}=e^{1}\times(1+2\times1)=3e$$
+
+</details>
 
 **⚠ 高频失分点**
 

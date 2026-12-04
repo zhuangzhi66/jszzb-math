@@ -56,19 +56,32 @@ $\int_{-a}^{a}|x|\,\mathrm{d}x=a^{2}$。一般的绝对值被积函数，按绝�
 
 **例 1**（难度：低 · 填空题）　$\int_{-1}^{1}\dfrac{x\cos x}{1+x^{2}}\,\mathrm{d}x=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　积分区间 $[-1,1]$ 关于原点对称。记 $f(x)=\dfrac{x\cos x}{1+x^{2}}$，则
 
 $$f(-x)=\frac{(-x)\cos(-x)}{1+(-x)^{2}}=\frac{-x\cos x}{1+x^{2}}=-f(x)$$
 
 被积函数是奇函数，所以积分为 $0$。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　$\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}\left(x^{3}+\cos^{2}x\right)\mathrm{d}x=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　区间对称。$x^{3}$ 是奇函数，积分为 $0$；$\cos^{2}x$ 是偶函数，所以
 
 $$\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}\left(x^{3}+\cos^{2}x\right)\mathrm{d}x=0+2\int_{0}^{\frac{\pi}{2}}\cos^{2}x\,\mathrm{d}x=\int_{0}^{\frac{\pi}{2}}(1+\cos 2x)\,\mathrm{d}x=\left[x+\frac{\sin 2x}{2}\right]_{0}^{\frac{\pi}{2}}=\frac{\pi}{2}$$
 
+</details>
+
 **例 3**（难度：高 · 填空题）　$\int_{-1}^{1}\left(x^{3}\cos x+|x|\right)\mathrm{d}x=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -80,6 +93,8 @@ $$\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}\left(x^{3}+\cos^{2}x\right)\mathrm{d}x=0
    （在 $[0,1]$ 上 $|x|=x$；几何上它是底为 $2$、高为 $1$ 的三角形面积。）
 
 所以原式 $=0+1=1$。
+
+</details>
 
 **⚠ 高频失分点**
 

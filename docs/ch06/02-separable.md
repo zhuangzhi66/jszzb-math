@@ -58,6 +58,9 @@ $$\int\frac{1}{y}\,\mathrm{d}y=\ln\lvert y\rvert+C$$
 
 **例 1**（难度：低 · 填空题）　微分方程 $y'=e^{x-y}$ 的通解为　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$e^{x-y}=e^{x}e^{-y}$，右端是“只含 $x$ 的因式 × 只含 $y$ 的因式”，可分离变量：
 
 $$e^{y}\,\mathrm{d}y=e^{x}\,\mathrm{d}x$$
@@ -70,7 +73,12 @@ $$e^{y}=e^{x}+C$$
 
 $$y=\ln\left(e^{x}+C\right)$$
 
+</details>
+
 **例 2**（难度：中 · 填空题）　微分方程 $y'=\dfrac{x}{y}$ 满足初始条件 $y\big\vert_{x=0}=1$ 的特解为　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -81,7 +89,12 @@ $$y=\ln\left(e^{x}+C\right)$$
 2. 定常数：代入 $x=0$、$y=1$，得 $C=1$，所以 $y^{2}=x^{2}+1$。
 3. 定符号：开方得 $y=\pm\sqrt{x^{2}+1}$；初始条件 $y\big\vert_{x=0}=1>0$，特解是连续的，不会跳到负支，取 $y=\sqrt{x^{2}+1}$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求微分方程 $\cos y\,\mathrm{d}x+\left(1+e^{-x}\right)\sin y\,\mathrm{d}y=0$ 满足初始条件 $y\big\vert_{x=0}=\dfrac{\pi}{3}$ 的特解。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -106,6 +119,8 @@ $$y=\ln\left(e^{x}+C\right)$$
 所求特解为
 
 $$\cos y=\frac{e^{x}+1}{4}$$
+
+</details>
 
 **⚠ 高频失分点**
 

@@ -59,17 +59,30 @@ $$\int\frac{\mathrm{d}u}{a^{2}+u^{2}}=\frac{1}{a}\arctan\frac{u}{a}+C$$
 
 **例 1**（难度：低 · 计算题）　求 $\int(2x+1)^{10}\,\mathrm{d}x$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　把 $2x+1$ 看作 $u$，则 $\mathrm{d}u=2\,\mathrm{d}x$，即 $\mathrm{d}x=\dfrac{1}{2}\mathrm{d}u$：
 
 $$\int(2x+1)^{10}\,\mathrm{d}x=\frac{1}{2}\int(2x+1)^{10}\,\mathrm{d}(2x+1)=\frac{1}{2}\cdot\frac{(2x+1)^{11}}{11}+C=\frac{(2x+1)^{11}}{22}+C$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求 $\int x\sqrt{1+x^{2}}\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　复合部分是 $\sqrt{1+x^{2}}$，内层 $u=1+x^{2}$，$\mathrm{d}u=2x\,\mathrm{d}x$，剩余因子 $x\,\mathrm{d}x=\dfrac{1}{2}\mathrm{d}u$：
 
 $$\int x\sqrt{1+x^{2}}\,\mathrm{d}x=\frac{1}{2}\int\sqrt{1+x^{2}}\,\mathrm{d}(1+x^{2})=\frac{1}{2}\cdot\frac{2}{3}\left(1+x^{2}\right)^{\frac{3}{2}}+C=\frac{1}{3}\left(1+x^{2}\right)^{\frac{3}{2}}+C$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求 $\int\dfrac{\mathrm{d}x}{x^{2}+2x+5}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -82,6 +95,8 @@ $$\int x\sqrt{1+x^{2}}\,\mathrm{d}x=\frac{1}{2}\int\sqrt{1+x^{2}}\,\mathrm{d}(1+
    $$\int\frac{\mathrm{d}x}{(x+1)^{2}+4}=\int\frac{\mathrm{d}(x+1)}{(x+1)^{2}+2^{2}}=\frac{1}{2}\arctan\frac{x+1}{2}+C$$
 
    用的是扩展公式 $\int\dfrac{\mathrm{d}u}{a^{2}+u^{2}}=\dfrac{1}{a}\arctan\dfrac{u}{a}+C$，其中 $a=2$。
+
+</details>
 
 **⚠ 高频失分点**
 

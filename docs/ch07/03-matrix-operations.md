@@ -88,15 +88,23 @@ $$A=\begin{pmatrix}1&2\\3&4\end{pmatrix},\qquad B=\begin{pmatrix}2&0\\1&1\end{pm
 
 则 $AB=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$AB$ 的第 $i$ 行第 $j$ 列元素是 $A$ 的第 $i$ 行乘 $B$ 的第 $j$ 列。第 $1$ 行 $(1,2)$ 乘 $B$ 的两列，得 $1\times2+2\times1=4$，$1\times0+2\times1=2$；第 $2$ 行 $(3,4)$ 乘 $B$ 的两列，得 $3\times2+4\times1=10$，$3\times0+4\times1=4$。所以
 
 $$AB=\begin{pmatrix}4&2\\10&4\end{pmatrix}$$
+
+</details>
 
 **例 2**（难度：中 · 计算题）　设
 
 $$A=\begin{pmatrix}1&2&0\\-1&1&1\end{pmatrix},\qquad B=\begin{pmatrix}1&0\\1&1\\0&-1\end{pmatrix}$$
 
 求 $AB$、$BA$ 和 $A^{T}B^{T}$。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -114,11 +122,16 @@ $$A=\begin{pmatrix}1&2&0\\-1&1&1\end{pmatrix},\qquad B=\begin{pmatrix}1&0\\1&1\\
 
    $$A^{T}B^{T}=(BA)^{T}=\begin{pmatrix}1&0&1\\2&3&-1\\0&1&-1\end{pmatrix}$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设
 
 $$A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$$
 
 求 $A^{n}$（$n$ 为正整数）。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -145,6 +158,8 @@ $$A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$$
    $$B=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad B^{2}=O$$
 
    $E$ 与 $B$ 可交换，所以 $A^{n}=(E+B)^{n}=E+nB$，结果相同。
+
+</details>
 
 **⚠ 高频失分点**
 

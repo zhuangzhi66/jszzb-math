@@ -54,11 +54,19 @@ $\dfrac{\infty}{\infty}$ 型的分式，分子、分母同除以最高次幂，�
 
 **例 1**（难度：低 · 计算题）　求 $\lim\limits_{x\to 0}\dfrac{1-\cos 2x}{x\sin x}$。
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　代入 $x=0$，分子、分母都是 $0$，是 $\dfrac{0}{0}$ 型。分子、分母都是“整体”，直接等价替换：$1-\cos 2x\sim\dfrac{(2x)^{2}}{2}=2x^{2}$，$\sin x\sim x$。
 
 $$\lim_{x\to 0}\frac{1-\cos 2x}{x\sin x}=\lim_{x\to 0}\frac{2x^{2}}{x\cdot x}=2$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求 $\lim\limits_{x\to 0}\dfrac{x-\sin x}{x^{2}\ln(1+x)}$。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -75,7 +83,12 @@ $$\lim_{x\to 0}\frac{1-\cos 2x}{x\sin x}=\lim_{x\to 0}\frac{2x^{2}}{x\cdot x}=2$
 
    $$\lim_{x\to 0}\frac{1-\cos x}{3x^{2}}=\lim_{x\to 0}\frac{\dfrac{x^{2}}{2}}{3x^{2}}=\frac{1}{6}$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求 $\lim\limits_{x\to 0}\left(\dfrac{1}{x}-\dfrac{1}{e^{x}-1}\right)$。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -90,6 +103,8 @@ $$\lim_{x\to 0}\frac{1-\cos 2x}{x\sin x}=\lim_{x\to 0}\frac{2x^{2}}{x\cdot x}=2$
 3. 分子是加减结构，不能替换（把 $e^{x}-1$ 换成 $x$ 会让分子变成 $0$）。用洛必达法则：
 
    $$\lim_{x\to 0}\frac{e^{x}-1-x}{x^{2}}=\lim_{x\to 0}\frac{e^{x}-1}{2x}=\lim_{x\to 0}\frac{x}{2x}=\frac{1}{2}$$
+
+</details>
 
 **⚠ 高频失分点**
 

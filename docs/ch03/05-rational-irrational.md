@@ -57,6 +57,9 @@ $$\frac{2x+1}{(x+1)(x+2)}=\frac{A}{x+1}+\frac{B}{x+2}$$
 
 **例 1**（难度：低 · 计算题）　求 $\int\dfrac{x^{2}}{1+x^{2}}\,\mathrm{d}x$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　假分式，先化简：
 
 $$\frac{x^{2}}{1+x^{2}}=\frac{(1+x^{2})-1}{1+x^{2}}=1-\frac{1}{1+x^{2}}$$
@@ -65,7 +68,12 @@ $$\frac{x^{2}}{1+x^{2}}=\frac{(1+x^{2})-1}{1+x^{2}}=1-\frac{1}{1+x^{2}}$$
 
 $$\int\frac{x^{2}}{1+x^{2}}\,\mathrm{d}x=\int\left(1-\frac{1}{1+x^{2}}\right)\mathrm{d}x=x-\arctan x+C$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求 $\int\dfrac{\mathrm{d}x}{x^{2}-1}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　分母 $x^{2}-1=(x-1)(x+1)$。设
 
@@ -75,7 +83,12 @@ $$\frac{1}{(x-1)(x+1)}=\frac{A}{x-1}+\frac{B}{x+1}$$
 
 $$\int\frac{\mathrm{d}x}{x^{2}-1}=\frac{1}{2}\int\left(\frac{1}{x-1}-\frac{1}{x+1}\right)\mathrm{d}x=\frac{1}{2}\ln\left|\frac{x-1}{x+1}\right|+C$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求 $\int\dfrac{2x+1}{x^{2}+3x+2}\,\mathrm{d}x$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -87,6 +100,8 @@ $$\int\frac{\mathrm{d}x}{x^{2}-1}=\frac{1}{2}\int\left(\frac{1}{x-1}-\frac{1}{x+
 3. 所以
 
    $$\int\frac{2x+1}{x^{2}+3x+2}\,\mathrm{d}x=\int\left(\frac{3}{x+2}-\frac{1}{x+1}\right)\mathrm{d}x=3\ln|x+2|-\ln|x+1|+C$$
+
+</details>
 
 **⚠ 高频失分点**
 

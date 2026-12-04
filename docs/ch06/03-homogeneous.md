@@ -53,6 +53,9 @@ $$\frac{du}{\varphi(u)-u}=\frac{dx}{x}$$
 
 **例 1**（难度：低 · 填空题）　微分方程 $y'=\dfrac{y}{x}+\tan\dfrac{y}{x}$ 的通解为　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　右端是 $\dfrac{y}{x}$ 的函数，是齐次方程。令 $u=\dfrac{y}{x}$，则 $y'=u+x\dfrac{du}{dx}$，代入得
 
 $$u+x\frac{du}{dx}=u+\tan u$$
@@ -69,7 +72,12 @@ $$\ln\lvert\sin u\rvert=\ln\lvert x\rvert+C_1\qquad\Rightarrow\qquad\sin u=Cx$$
 
 $$\sin\frac{y}{x}=Cx$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求微分方程 $xy'=y\left(1+\ln\dfrac{y}{x}\right)$ 满足初始条件 $y\big\vert_{x=1}=e^{2}$ 的特解。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -90,7 +98,12 @@ $$\sin\frac{y}{x}=Cx$$
 
 所求特解为 $y=xe^{2x}$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求微分方程 $\left(x^{2}+y^{2}\right)\mathrm{d}x-xy\,\mathrm{d}y=0$ 满足初始条件 $y\big\vert_{x=1}=2$ 的特解。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -119,6 +132,8 @@ $$\sin\frac{y}{x}=Cx$$
 $$\frac{y^{2}}{2x^{2}}=\ln\lvert x\rvert+2$$
 
 即 $y^{2}=2x^{2}\left(\ln\lvert x\rvert+2\right)$。初始点 $x=1$ 在 $x>0$ 一侧，$\lvert x\rvert=x$；又因 $y\big\vert_{x=1}=2>0$ 取正支，也可写成 $y=x\sqrt{2\ln x+4}$。
+
+</details>
 
 **⚠ 高频失分点**
 

@@ -73,17 +73,25 @@ $$D=\begin{vmatrix}2&1&3\\0&2&1\\1&-1&2\end{vmatrix}$$
 
 则 $D=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　用对角线法则，主对角线方向的三个乘积取正号，副对角线方向的三个乘积取负号：
 
 $$D=2\times2\times2+1\times1\times1+3\times0\times(-1)-3\times2\times1-1\times0\times2-2\times1\times(-1)$$
 
 $$=8+1+0-6-0+2=5$$
 
+</details>
+
 **例 2**（难度：中 · 填空题）　关于 $x$ 的方程
 
 $$\begin{vmatrix}x&1&1\\1&x&1\\1&1&x\end{vmatrix}=0$$
 
 的根为　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -101,9 +109,14 @@ $$\begin{vmatrix}x&1&1\\1&x&1\\1&1&x\end{vmatrix}=0$$
 
 4. 方程化为 $(x-1)^{2}(x+2)=0$，根为 $x=1$（二重根）和 $x=-2$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　计算四阶行列式
 
 $$D=\begin{vmatrix}0&2&1&3\\1&1&1&1\\1&3&2&1\\1&1&3&2\end{vmatrix}$$
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -122,6 +135,8 @@ $$D=\begin{vmatrix}0&2&1&3\\1&1&1&1\\1&3&2&1\\1&1&3&2\end{vmatrix}$$
    $$=2+0+12-0-2-0=12$$
 
 4. 所以 $D=-12$。
+
+</details>
 
 **⚠ 高频失分点**
 

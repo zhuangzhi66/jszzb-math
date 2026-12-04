@@ -91,13 +91,21 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
 A. $2\le I\le8$　　B. $2\le I\le6$　　C. $1\le I\le4$　　D. $6\le I\le8$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$f(x,y)=x+y+1$ 在矩形 $D$ 上，最小值 $m=f(0,0)=1$，最大值 $M=f(1,2)=4$；$D$ 的面积 $\sigma=1\times2=2$。由估值性质 $m\sigma\le I\le M\sigma$ 得
 
 $$2\le I\le8$$
 
 C 是漏乘面积 $\sigma=2$ 的结果；B 相当于把最大值误取成 $f(0,2)=3$，而 $f(1,2)=4$ 更大；D 凭空缩小了范围（直接计算可得 $I=5$，不在 D 内）。选 **A**。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　交换二次积分 $\int_{0}^{1}\mathrm{d}y\int_{y}^{\sqrt{y}}f(x,y)\,\mathrm{d}x$ 的积分次序，得　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -109,7 +117,12 @@ C 是漏乘面积 $\sigma=2$ 的结果；B 相当于把最大值误取成 $f(0,2
 
 4. 检验（取 $f=1$）：换序前的积分就是 $D$ 的面积，换序后 $\int_{0}^{1}\left(x-x^{2}\right)\mathrm{d}x=\dfrac{1}{2}-\dfrac{1}{3}=\dfrac{1}{6}$，两者一致。
 
+</details>
+
 **例 3**（难度：高 · 填空题）　交换二次积分 $I=\int_{0}^{1}\mathrm{d}x\int_{0}^{x^{2}}f(x,y)\,\mathrm{d}y+\int_{1}^{3}\mathrm{d}x\int_{0}^{\frac{3-x}{2}}f(x,y)\,\mathrm{d}y$ 的积分次序，得　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -120,6 +133,8 @@ C 是漏乘面积 $\sigma=2$ 的结果；B 相当于把最大值误取成 $f(0,2
    $$I=\int_{0}^{1}\mathrm{d}y\int_{\sqrt{y}}^{3-2y}f(x,y)\,\mathrm{d}x$$
 
 4. 检验（取 $f=1$）：换序前 $\int_{0}^{1}x^{2}\,\mathrm{d}x+\int_{1}^{3}\dfrac{3-x}{2}\,\mathrm{d}x=\dfrac{1}{3}+1=\dfrac{4}{3}$；换序后 $\int_{0}^{1}\left(3-2y-\sqrt{y}\right)\mathrm{d}y=3-1-\dfrac{2}{3}=\dfrac{4}{3}$，一致。
+
+</details>
 
 **⚠ 高频失分点**
 

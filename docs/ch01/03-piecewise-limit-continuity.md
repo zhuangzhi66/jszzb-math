@@ -64,17 +64,25 @@ $$f(x)=\begin{cases}e^{x}, & x<0,\\ a+x, & x\ge 0\end{cases}$$
 
 在 $x=0$ 处连续，则 $a=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 1. 左极限：$\lim\limits_{x\to 0^{-}}e^{x}=1$。
 2. 右极限与函数值：$\lim\limits_{x\to 0^{+}}(a+x)=a=f(0)$。
 3. 连续要求三者相等，所以 $a=1$。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设函数
 
 $$f(x)=\begin{cases}\dfrac{\sin 2x}{x}, & x<0,\\[6pt] a+x, & x\ge 0\end{cases}$$
 
 在 $x=0$ 处连续，则 $a=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -85,11 +93,16 @@ $$f(x)=\begin{cases}\dfrac{\sin 2x}{x}, & x<0,\\[6pt] a+x, & x\ge 0\end{cases}$$
 2. 右极限与函数值（用 $x\ge 0$ 那一段）：$\lim\limits_{x\to 0^{+}}(a+x)=a=f(0)$。
 3. 连续要求三者相等，所以 $a=2$。
 
+</details>
+
 **例 3**（难度：高 · 填空题）　设函数
 
 $$f(x)=\begin{cases}\ln(1+2x), & x\le 0,\\ ax+b, & x>0\end{cases}$$
 
 在 $x=0$ 处可导，则 $a=$　　　，$b=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　可导的前提是连续，分两步做：
 
@@ -97,6 +110,8 @@ $$f(x)=\begin{cases}\ln(1+2x), & x\le 0,\\ ax+b, & x>0\end{cases}$$
 2. 用可导定 $a$：在各自段内求导。$\left[\ln(1+2x)\right]'=\dfrac{2}{1+2x}$，左导数 $f'_{-}(0)=\dfrac{2}{1+0}=2$；右导数 $f'_{+}(0)=a$。左、右导数相等，得 $a=2$。
 
 所以 $a=2$，$b=0$。
+
+</details>
 
 **⚠ 高频失分点**
 

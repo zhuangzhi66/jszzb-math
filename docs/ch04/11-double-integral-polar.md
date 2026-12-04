@@ -58,6 +58,9 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 
 **例 1**（难度：低 · 计算题）　计算 $\iint_{D}e^{-(x^{2}+y^{2})}\,\mathrm{d}\sigma$，其中 $D=\{(x,y)\mid x^{2}+y^{2}\le1\}$.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 1. 极坐标：$D$ 为 $0\le\theta\le2\pi$，$0\le r\le1$；$e^{-(x^{2}+y^{2})}=e^{-r^{2}}$，$\mathrm{d}\sigma=r\,\mathrm{d}r\,\mathrm{d}\theta$。
@@ -71,7 +74,12 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 
 4. 外层：$\int_{0}^{2\pi}\dfrac{1}{2}\left(1-\dfrac{1}{e}\right)\mathrm{d}\theta=2\pi\times\dfrac{1}{2}\left(1-\dfrac{1}{e}\right)=\pi\left(1-\dfrac{1}{e}\right)$。
 
+</details>
+
 **例 2**（难度：中 · 计算题）　计算 $\iint_{D}\sqrt{x^{2}+y^{2}}\,\mathrm{d}\sigma$，其中 $D=\{(x,y)\mid x^{2}+y^{2}\le2x\}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -86,7 +94,12 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 
    $$\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}\frac{8}{3}\cos^{3}\theta\,\mathrm{d}\theta=\frac{8}{3}\times2\int_{0}^{\frac{\pi}{2}}\cos^{3}\theta\,\mathrm{d}\theta=\frac{16}{3}\left[\sin\theta-\frac{\sin^{3}\theta}{3}\right]_{0}^{\frac{\pi}{2}}=\frac{16}{3}\times\frac{2}{3}=\frac{32}{9}$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　计算 $\iint_{D}\sin\sqrt{x^{2}+y^{2}}\,\mathrm{d}\sigma$，其中 $D=\{(x,y)\mid\pi^{2}\le x^{2}+y^{2}\le4\pi^{2}\}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -101,6 +114,8 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\iint_{D}f(r\cos\theta,\ r\sin\theta)\,r\,\m
 
    其中 $-r\cos r$ 在 $r=2\pi$ 处是 $-2\pi$，在 $r=\pi$ 处是 $-\pi\cdot(-1)=\pi$。
 4. 外层：$2\pi\times(-3\pi)=-6\pi^{2}$。结果为负，是因为在 $[\pi,2\pi]$ 上 $\sin r<0$。
+
+</details>
 
 **⚠ 高频失分点**
 

@@ -67,13 +67,21 @@ $\lvert kA\rvert$ 中是 $k^{n}$ 而不是 $k$：$kA$ 的每一列都有公因�
 
 A. $6$　　B. $18$　　C. $54$　　D. $162$
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$A$ 是三阶方阵，由 $\lvert kA\rvert=k^{3}\lvert A\rvert$ 得
 
 $$\lvert 3A\rvert=3^{3}\times2=54$$
 
 选 **C**。A 对应只乘一个 $3$ 的错误，B 对应把阶数当成 $2$ 的错误，D 对应多乘一个 $3$ 的错误。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设 $A$ 为三阶方阵，$\lvert A\rvert=2$，则 $\left\lvert\left(\dfrac{1}{2}A\right)^{2}\right\rvert=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -87,6 +95,8 @@ $$\lvert 3A\rvert=3^{3}\times2=54$$
 
 3. 所以原式等于 $\left(\dfrac{1}{4}\right)^{2}=\dfrac{1}{16}$。
 
+</details>
+
 **例 3**（难度：高 · 选择题）　已知三阶行列式
 
 $$D_{1}=\begin{vmatrix}a_{1}&a_{2}&a_{3}\\ b_{1}&b_{2}&b_{3}\\ c_{1}&c_{2}&c_{3}\end{vmatrix}=2$$
@@ -96,6 +106,9 @@ $$D_{1}=\begin{vmatrix}a_{1}&a_{2}&a_{3}\\ b_{1}&b_{2}&b_{3}\\ c_{1}&c_{2}&c_{3}
 $$D_{2}=\begin{vmatrix}3c_{1}&3c_{2}&3c_{3}\\ b_{1}+2a_{1}&b_{2}+2a_{2}&b_{3}+2a_{3}\\ a_{1}&a_{2}&a_{3}\end{vmatrix}=$$
 
 A. $6$　　B. $-6$　　C. $-2$　　D. $2$
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　从 $D_{1}$ 出发，一步一步变成 $D_{2}$，同时记下行列式的值。
 
@@ -112,6 +125,8 @@ A. $6$　　B. $-6$　　C. $-2$　　D. $2$
    $$D_{2}=-6$$
 
 选 **B**。
+
+</details>
 
 **⚠ 高频失分点**
 

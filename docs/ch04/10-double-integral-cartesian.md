@@ -55,6 +55,9 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
 **例 1**（难度：低 · 计算题）　计算 $\iint_{D}xy\,\mathrm{d}\sigma$，其中 $D$ 是由直线 $x=0$、$y=0$ 与 $x+y=1$ 所围成的闭区域.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 1. 画区域：三角形，顶点为 $(0,0)$、$(1,0)$、$(0,1)$。按 X 型：$0\le x\le1$，$0\le y\le1-x$。
@@ -66,7 +69,12 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
    $$\int_{0}^{1}\left(\frac{x^{3}}{2}-x^{2}+\frac{x}{2}\right)\mathrm{d}x=\frac{1}{8}-\frac{1}{3}+\frac{1}{4}=\frac{3-8+6}{24}=\frac{1}{24}$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　计算 $\iint_{D}\left(x^{2}+y^{2}-2x\right)\mathrm{d}\sigma$，其中 $D=\{(x,y)\mid -1\le x\le1,\ 0\le y\le1\}$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -80,7 +88,12 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
 
 3. 所以原式 $=2\times\dfrac{2}{3}=\dfrac{4}{3}$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　计算 $\iint_{D}e^{-y^{2}}\,\mathrm{d}\sigma$，其中 $D$ 是由直线 $y=x$、直线 $y=1$ 与 $y$ 轴所围成的闭区域.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -93,6 +106,8 @@ $$\iint_{D}f(x,y)\,\mathrm{d}\sigma=\int_{c}^{d}\mathrm{d}y\int_{\psi_{1}(y)}^{\
    凑微分 $y\,\mathrm{d}y=\dfrac{1}{2}\mathrm{d}\left(y^{2}\right)$（见 [3.2](../ch03/02-substitution-first.md)）：
 
    $$\int_{0}^{1}y e^{-y^{2}}\,\mathrm{d}y=-\frac{1}{2}\left[e^{-y^{2}}\right]_{0}^{1}=\frac{1}{2}\left(1-\frac{1}{e}\right)$$
+
+</details>
 
 **⚠ 高频失分点**
 

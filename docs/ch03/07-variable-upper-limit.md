@@ -52,13 +52,21 @@ $$\frac{\mathrm{d}}{\mathrm{d}x}\int_{\psi(x)}^{\varphi(x)}f(t)\,\mathrm{d}t=f[\
 
 **例 1**（难度：低 · 填空题）　设 $F(x)=\int_{0}^{x}e^{-t^{2}}\,\mathrm{d}t$，则 $F'(x)=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　被积函数只含 $t$，上限是 $x$，所以
 
 $$F'(x)=e^{-x^{2}}$$
 
 （这个积分本身“积不出来”，但求导不需要先积出来。）
 
+</details>
+
 **例 2**（难度：中 · 填空题）　$\dfrac{\mathrm{d}}{\mathrm{d}x}\int_{0}^{x^{2}}\dfrac{\mathrm{d}t}{1+t^{3}}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　上限是 $x^{2}$：先把上限代入被积函数，再乘以上限的导数 $2x$。
 
@@ -66,7 +74,12 @@ $$\frac{\mathrm{d}}{\mathrm{d}x}\int_{0}^{x^{2}}\frac{\mathrm{d}t}{1+t^{3}}=\fra
 
 （下限是常数 $0$，导数为 $0$，不用管。）
 
+</details>
+
 **例 3**（难度：高 · 填空题）　$\lim\limits_{x\to 0}\dfrac{\int_{0}^{x}\left(\sqrt{1+t^{2}}-1\right)\mathrm{d}t}{x^{3}}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -78,6 +91,8 @@ $$\frac{\mathrm{d}}{\mathrm{d}x}\int_{0}^{x^{2}}\frac{\mathrm{d}t}{1+t^{3}}=\fra
 3. 用等价无穷小 $\sqrt{1+x^{2}}-1\sim\dfrac{x^{2}}{2}$：
 
    $$\lim_{x\to 0}\frac{\dfrac{x^{2}}{2}}{3x^{2}}=\frac{1}{6}$$
+
+</details>
 
 **⚠ 高频失分点**
 

@@ -53,17 +53,30 @@ $$\lim\frac{\alpha}{\beta}=\lim\frac{\alpha'}{\beta'}$$
 
 **例 1**（难度：低 · 填空题）　$\lim\limits_{x\to 0}\dfrac{\left(e^{x}-1\right)\sin 2x}{x\ln(1+3x)}=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$\dfrac{0}{0}$ 型。分子、分母都是乘积结构，每个因式整体替换：$e^{x}-1\sim x$，$\sin 2x\sim 2x$，$\ln(1+3x)\sim 3x$。
 
 $$\lim_{x\to 0}\frac{\left(e^{x}-1\right)\sin 2x}{x\ln(1+3x)}=\lim_{x\to 0}\frac{x\cdot 2x}{x\cdot 3x}=\frac{2}{3}$$
 
+</details>
+
 **例 2**（难度：中 · 填空题）　$\lim\limits_{x\to 0}\dfrac{\sqrt{1+x^{2}}-1}{1-\cos x}=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　式中的“方框”是 $x^{2}$ 而不是 $x$，要用复合推广的形式：$\sqrt{1+x^{2}}-1\sim\dfrac{x^{2}}{2}$，$1-\cos x\sim\dfrac{x^{2}}{2}$。
 
 $$\lim_{x\to 0}\frac{\sqrt{1+x^{2}}-1}{1-\cos x}=\lim_{x\to 0}\frac{\dfrac{x^{2}}{2}}{\dfrac{x^{2}}{2}}=1$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求 $\lim\limits_{x\to 0}\dfrac{\tan x-\sin x}{x^{3}}$。
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -74,6 +87,8 @@ $$\tan x-\sin x=\tan x\,(1-\cos x)$$
 此时是乘积结构，可以整体替换：$\tan x\sim x$，$1-\cos x\sim\dfrac{x^{2}}{2}$，所以
 
 $$\lim_{x\to 0}\frac{\tan x-\sin x}{x^{3}}=\lim_{x\to 0}\frac{x\cdot\dfrac{x^{2}}{2}}{x^{3}}=\frac{1}{2}$$
+
+</details>
 
 **⚠ 高频失分点**
 

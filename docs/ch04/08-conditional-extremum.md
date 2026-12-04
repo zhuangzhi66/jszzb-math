@@ -71,6 +71,9 @@ $$\begin{cases}L_{x}=f_{x}(x,y)+\lambda\varphi_{x}(x,y)=0,\\ L_{y}=f_{y}(x,y)+\l
 
 **例 1**（难度：低 · 计算题）　求函数 $z=xy$ 在条件 $x+y=1$ 下的极值.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 1. 约束条件写成 $\varphi=x+y-1=0$，作 $L=xy+\lambda(x+y-1)$。
@@ -82,7 +85,12 @@ $$\begin{cases}L_{x}=f_{x}(x,y)+\lambda\varphi_{x}(x,y)=0,\\ L_{y}=f_{y}(x,y)+\l
 4. 判定：由约束条件得 $y=1-x$，$z=x(1-x)$，$\dfrac{\mathrm{d}z}{\mathrm{d}x}=1-2x$，$\dfrac{\mathrm{d}^{2}z}{\mathrm{d}x^{2}}=-2<0$，所以 $x=\dfrac{1}{2}$ 是极大值点。
 5. 极值：$z=\dfrac{1}{2}\times\dfrac{1}{2}=\dfrac{1}{4}$，即在点 $\left(\dfrac{1}{2},\dfrac{1}{2}\right)$ 处取得极大值 $\dfrac{1}{4}$。
 
+</details>
+
 **例 2**（难度：中 · 综合题）　要做一个容积为 $V$（$V>0$，为定值）的无盖长方体水箱，问底面尺寸与高各为多少时，用料最省？
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -108,7 +116,12 @@ $$\begin{cases}L_{x}=f_{x}(x,y)+\lambda\varphi_{x}(x,y)=0,\\ L_{y}=f_{y}(x,y)+\l
 5. 判定：由约束条件解出 $z=\dfrac{V}{xy}$ 代入，得 $S=xy+\dfrac{2V}{x}+\dfrac{2V}{y}$。在点 $\left(\sqrt[3]{2V},\sqrt[3]{2V}\right)$ 处，$A=S_{xx}=\dfrac{4V}{x^{3}}=2$，$B=1$，$C=2$，$AC-B^{2}=3>0$，$A>0$，是极小值点；驻点唯一，且 $x$、$y$ 趋于 $0$ 或无限增大时 $S$ 无限变大，所以它也是最小值点。
 6. 作答：当长、宽都是 $\sqrt[3]{2V}$，高为 $\sqrt[3]{\dfrac{V}{4}}$（高是长的一半）时用料最省，此时用料 $S=3\sqrt[3]{4V^{2}}$。
 
+</details>
+
 **例 3**（难度：高 · 综合题）　求函数 $f(x,y)=x^{2}+y^{2}-xy+x+y$ 在闭区域 $D=\{(x,y)\mid x\le0,\ y\le0,\ x+y\ge-3\}$ 上的最大值与最小值.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -121,6 +134,8 @@ $$\begin{cases}L_{x}=f_{x}(x,y)+\lambda\varphi_{x}(x,y)=0,\\ L_{y}=f_{y}(x,y)+\l
    - 顶点：$f(0,0)=0$，$f(-3,0)=6$，$f(0,-3)=6$。
 
 3. 比较所有候选值 $-1$，$-\dfrac{1}{4}$，$-\dfrac{1}{4}$，$-\dfrac{3}{4}$，$0$，$6$，$6$：最大值为 $6$，在点 $(-3,0)$ 和 $(0,-3)$ 处取得；最小值为 $-1$，在点 $(-1,-1)$ 处取得。
+
+</details>
 
 **⚠ 高频失分点**
 

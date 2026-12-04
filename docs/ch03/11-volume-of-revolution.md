@@ -54,11 +54,19 @@ $$V_{y}=\pi\int_{c}^{d}\left[\psi^{2}(y)-\varphi^{2}(y)\right]\mathrm{d}y$$
 
 **例 1**（难度：低 · 计算题）　求由曲线 $y=\sqrt{x}$、$x$ 轴与直线 $x=1$ 所围成的平面图形绕 $x$ 轴旋转一周所得旋转体的体积.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　绕 $x$ 轴，选 $x$ 为积分变量，$x\in[0,1]$，截面圆的半径 $r=y=\sqrt{x}$：
 
 $$V_{x}=\pi\int_{0}^{1}\left(\sqrt{x}\right)^{2}\mathrm{d}x=\pi\int_{0}^{1}x\,\mathrm{d}x=\frac{\pi}{2}$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求曲线 $y=x^{2}$ 与直线 $y=x$ 所围成平面图形绕 $x$ 轴旋转一周所得旋转体的体积.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -67,7 +75,12 @@ $$V_{x}=\pi\int_{0}^{1}\left(\sqrt{x}\right)^{2}\mathrm{d}x=\pi\int_{0}^{1}x\,\m
 
    $$V_{x}=\pi\int_{0}^{1}\left[x^{2}-\left(x^{2}\right)^{2}\right]\mathrm{d}x=\pi\int_{0}^{1}\left(x^{2}-x^{4}\right)\mathrm{d}x=\pi\left(\frac{1}{3}-\frac{1}{5}\right)=\frac{2\pi}{15}$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求曲线 $y=x^{2}$ 与直线 $y=x$ 所围成平面图形绕 $y$ 轴旋转一周所得旋转体的体积.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -76,6 +89,8 @@ $$V_{x}=\pi\int_{0}^{1}\left(\sqrt{x}\right)^{2}\mathrm{d}x=\pi\int_{0}^{1}x\,\m
 3. 在 $[0,1]$ 上，截面圆环的外半径是 $\sqrt{y}$，内半径是 $y$。
 
    $$V_{y}=\pi\int_{0}^{1}\left[\left(\sqrt{y}\right)^{2}-y^{2}\right]\mathrm{d}y=\pi\int_{0}^{1}\left(y-y^{2}\right)\mathrm{d}y=\pi\left(\frac{1}{2}-\frac{1}{3}\right)=\frac{\pi}{6}$$
+
+</details>
 
 **⚠ 高频失分点**
 

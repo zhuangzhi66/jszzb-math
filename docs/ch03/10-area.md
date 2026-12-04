@@ -52,6 +52,9 @@ $$S=\int_{c}^{d}\left[\psi(y)-\varphi(y)\right]\mathrm{d}y$$
 
 **例 1**（难度：低 · 计算题）　求曲线 $y=x^{2}$ 与直线 $y=x$ 所围成平面图形的面积.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**
 
 1. 交点：$x^{2}=x$，得 $x=0$ 或 $x=1$，交点为 $(0,0)$、$(1,1)$。
@@ -60,13 +63,23 @@ $$S=\int_{c}^{d}\left[\psi(y)-\varphi(y)\right]\mathrm{d}y$$
 
    $$S=\int_{0}^{1}\left(x-x^{2}\right)\mathrm{d}x=\left[\frac{x^{2}}{2}-\frac{x^{3}}{3}\right]_{0}^{1}=\frac{1}{2}-\frac{1}{3}=\frac{1}{6}$$
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求曲线 $y=e^{x}$、直线 $y=e$ 与 $y$ 轴所围成平面图形的面积.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　三条边界：$y=e^{x}$ 在下，$y=e$ 在上，左边界是 $y$ 轴（$x=0$）。$y=e^{x}$ 与 $y=e$ 的交点：$e^{x}=e$，得 $x=1$。所以积分区间是 $[0,1]$：
 
 $$S=\int_{0}^{1}\left(e-e^{x}\right)\mathrm{d}x=\left[ex-e^{x}\right]_{0}^{1}=(e-e)-(0-1)=1$$
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求曲线 $y^{2}=2x$ 与直线 $y=x-4$ 所围成平面图形的面积.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -75,6 +88,8 @@ $$S=\int_{0}^{1}\left(e-e^{x}\right)\mathrm{d}x=\left[ex-e^{x}\right]_{0}^{1}=(e
 3. 面积：
 
    $$S=\int_{-2}^{4}\left(y+4-\frac{y^{2}}{2}\right)\mathrm{d}y=\left[\frac{y^{2}}{2}+4y-\frac{y^{3}}{6}\right]_{-2}^{4}=\frac{40}{3}-\left(-\frac{14}{3}\right)=18$$
+
+</details>
 
 **⚠ 高频失分点**
 

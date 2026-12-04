@@ -70,22 +70,35 @@ $$\int\sec x\tan x\,\mathrm{d}x=\sec x+C,\qquad \int\csc x\cot x\,\mathrm{d}x=-\
 
 **例 1**（难度：低 · 填空题）　$\int\left(2x+e^{x}\right)\mathrm{d}x=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　逐项积分：$\int 2x\,\mathrm{d}x=x^{2}$，$\int e^{x}\,\mathrm{d}x=e^{x}$，所以
 
 $$\int\left(2x+e^{x}\right)\mathrm{d}x=x^{2}+e^{x}+C$$
 
 检验：$\left(x^{2}+e^{x}+C\right)'=2x+e^{x}$，正确。
 
+</details>
+
 **例 2**（难度：中 · 填空题）　设 $f(x)$ 的一个原函数为 $x\ln x$，则 $f'(x)=$　　　.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
 1. “$x\ln x$ 是 $f(x)$ 的一个原函数”，即 $f(x)=(x\ln x)'=\ln x+1$。
 2. 再求导：$f'(x)=\dfrac{1}{x}$。
 
+</details>
+
 **例 3**（难度：高 · 选择题）　下列等式中正确的是（　）
 
 A. $\int f'(x)\,\mathrm{d}x=f(x)$　　B. $\dfrac{\mathrm{d}}{\mathrm{d}x}\left[\int f(x)\,\mathrm{d}x\right]=f(x)$　　C. $\int f'(x)\,\mathrm{d}x=f'(x)+C$　　D. $\mathrm{d}\left[\int f(x)\,\mathrm{d}x\right]=f(x)$
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　逐项对照“积分与求导互为逆运算”：
 
@@ -95,6 +108,8 @@ A. $\int f'(x)\,\mathrm{d}x=f(x)$　　B. $\dfrac{\mathrm{d}}{\mathrm{d}x}\left[
 - D 错。微分要带 $\mathrm{d}x$：$\mathrm{d}\left[\int f(x)\,\mathrm{d}x\right]=f(x)\,\mathrm{d}x$。
 
 故选 **B**。
+
+</details>
 
 **⚠ 高频失分点**
 

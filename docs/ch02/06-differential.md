@@ -53,13 +53,26 @@ $\mathrm{d}y\big|_{x=x_0}=f'(x_0)\,\mathrm{d}x$：先求导，再代值。
 
 **例 1**（难度：低 · 填空题）　设 $y=x^{3}-2x$，则 $\mathrm{d}y=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$y'=3x^{2}-2$，所以 $\mathrm{d}y=(3x^{2}-2)\,\mathrm{d}x$。
+
+</details>
 
 **例 2**（难度：中 · 填空题）　设 $y=\ln(1+x^{2})$，则 $\mathrm{d}y\big|_{x=2}=$　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　先求导：$y'=\dfrac{2x}{1+x^{2}}$，所以 $\mathrm{d}y=\dfrac{2x}{1+x^{2}}\,\mathrm{d}x$。再代值：$\mathrm{d}y\big|_{x=2}=\dfrac{4}{5}\,\mathrm{d}x$。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　设 $y=y(x)$ 由方程 $xy=e^{x+y}$ 确定，求 $\mathrm{d}y$.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**　对方程两边同时取微分：
 
@@ -76,6 +89,8 @@ $$\left(x-e^{x+y}\right)\mathrm{d}y=\left(e^{x+y}-y\right)\mathrm{d}x$$
 所以
 
 $$\mathrm{d}y=\frac{e^{x+y}-y}{x-e^{x+y}}\,\mathrm{d}x$$
+
+</details>
 
 **⚠ 高频失分点**
 

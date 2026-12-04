@@ -63,6 +63,9 @@ $$\alpha_{1}=\begin{pmatrix}1\\1\\1\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix
 
 则向量组 $\alpha_{1},\alpha_{2},\alpha_{3}$ 的秩为　　　.
 
+<details>
+<summary>点击展开：解析</summary>
+
 **解析**　$\alpha_{3}=\alpha_{1}+\alpha_{2}$，去掉 $\alpha_{3}$ 不影响秩；$\alpha_{1},\alpha_{2}$ 不成比例，线性无关。所以 $\alpha_{1},\alpha_{2}$ 是一个极大线性无关组，秩为 $2$。
 
 若用行变换：对以向量为列的矩阵作 $r_{2}-r_{1}$、$r_{3}-r_{1}$（原矩阵第 2、3 行相同，此时两行仍相同），再作 $r_{3}-r_{2}$：
@@ -71,11 +74,16 @@ $$\begin{pmatrix}1&0&1\\1&1&2\\1&1&2\end{pmatrix}\longrightarrow\begin{pmatrix}1
 
 两个非零行，秩为 $2$；主元在第 1、2 列，极大无关组为 $\alpha_{1},\alpha_{2}$。
 
+</details>
+
 **例 2**（难度：中 · 计算题）　求向量组
 
 $$\alpha_{1}=\begin{pmatrix}1\\1\\1\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix}1\\2\\3\end{pmatrix},\qquad\alpha_{3}=\begin{pmatrix}2\\3\\4\end{pmatrix},\qquad\alpha_{4}=\begin{pmatrix}3\\5\\7\end{pmatrix}$$
 
 的秩和一个极大线性无关组.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -91,11 +99,16 @@ $$\alpha_{1}=\begin{pmatrix}1\\1\\1\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix
 
 4. 检验：再作 $r_{1}-r_{2}$ 化成行最简形，由第 3、4 列读出 $\alpha_{3}=\alpha_{1}+\alpha_{2}$，$\alpha_{4}=\alpha_{1}+2\alpha_{2}$，其余向量确能由 $\alpha_{1},\alpha_{2}$ 线性表示。
 
+</details>
+
 **例 3**（难度：高 · 计算题）　求向量组
 
 $$\alpha_{1}=\begin{pmatrix}1\\1\\0\\1\end{pmatrix},\qquad\alpha_{2}=\begin{pmatrix}0\\1\\1\\1\end{pmatrix},\qquad\alpha_{3}=\begin{pmatrix}1\\0\\-1\\0\end{pmatrix},\qquad\alpha_{4}=\begin{pmatrix}1\\0\\1\\0\end{pmatrix}$$
 
 的一个极大线性无关组，并把其余向量用该极大线性无关组线性表示.
+
+<details>
+<summary>点击展开：解析</summary>
 
 **解析**
 
@@ -120,6 +133,8 @@ $$\alpha_{1}=\begin{pmatrix}1\\1\\0\\1\end{pmatrix},\qquad\alpha_{2}=\begin{pmat
    第 3 列（唯一的非主元列）对应 $\alpha_{3}$，它的三个分量依次为 $1$、$-1$、$0$，分别是 $\alpha_{1}$、$\alpha_{2}$、$\alpha_{4}$ 的系数，所以
 
    $$\alpha_{3}=\alpha_{1}-\alpha_{2}$$
+
+</details>
 
 **⚠ 高频失分点**
 
